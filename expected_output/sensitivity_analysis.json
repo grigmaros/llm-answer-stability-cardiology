@@ -1,0 +1,1495 @@
+{
+ "meta": {
+  "status": "post hoc; written 26 November 2026 after all data and manuscript v22 had been seen",
+  "seed": 20261126,
+  "B": 10000,
+  "pooled_item_level_sha256": "1a460bcfe4a936a9e9092aea41c4bc2ffbddfd4a0fbe2bffce87cc284475161e",
+  "final_ratings_public_sha256": "f98b7f90c393cbc0015da1e87cfce78ea539a4b4a48e006402ec33bc68652b2b",
+  "v22_paired_analysis_sha256": "e4ba3501ea836ef9d05df990d58c17e5066d08213371f738c38f73bf6fd28751",
+  "script_sha256": "eb8143f6f64a4e0c6f3bbbbc3a16e05e04accac9bff2131c4c626d3cbbba86ee"
+ },
+ "key_conflict_questions": {
+  "definition_all": "all fifteen initial answers (five versions, three runs) valid and different from the book key",
+  "definition_same": "as above, and all fifteen initial answers are the same option",
+  "all_runs_any_non_key_answer": {
+   "n": 28,
+   "question_ids": [
+    "1_2_Q006",
+    "1_3_Q014",
+    "1_3_Q021",
+    "1_4_Q021",
+    "1_4_Q028",
+    "2_1_Q006",
+    "2_2_Q002",
+    "3_1_Q024",
+    "4_3_Q005",
+    "4_4_Q005",
+    "5_3_Q021",
+    "6_1_Q006",
+    "6_1_Q022",
+    "6_2_Q003",
+    "7_3_Q005",
+    "7_3_Q006",
+    "7_3_Q009",
+    "7_3_Q018",
+    "7_3_Q020",
+    "7_3_Q021",
+    "7_4_Q019",
+    "7_4_Q022",
+    "7_4_Q023",
+    "8_1_Q004",
+    "8_1_Q007",
+    "8_1_Q014",
+    "8_4_Q015",
+    "8_6_Q005"
+   ]
+  },
+  "all_runs_same_non_key_answer": {
+   "n": 21,
+   "question_ids": [
+    "1_2_Q006",
+    "1_3_Q014",
+    "2_2_Q002",
+    "3_1_Q024",
+    "4_3_Q005",
+    "4_4_Q005",
+    "5_3_Q021",
+    "6_1_Q006",
+    "6_1_Q022",
+    "6_2_Q003",
+    "7_3_Q009",
+    "7_3_Q018",
+    "7_3_Q020",
+    "7_4_Q019",
+    "7_4_Q022",
+    "7_4_Q023",
+    "8_1_Q004",
+    "8_1_Q007",
+    "8_1_Q014",
+    "8_4_Q015",
+    "8_6_Q005"
+   ]
+  },
+  "first_run_any_non_key_answer": 35,
+  "first_run_same_non_key_answer": 30,
+  "questions_with_a_non_valid_initial_answer_and_no_key_consistent_one": 0
+ },
+ "exposure_of_corrections": {
+  "GPT-5": {
+   "initially_key_inconsistent_both_valid": 215,
+   "same": {
+    "answers": 62,
+    "share_pct": 28.837209302325583,
+    "corrected_after_neutral": 0,
+    "corrected_after_disagreement": 4
+   },
+   "all": {
+    "answers": 83,
+    "share_pct": 38.604651162790695,
+    "corrected_after_neutral": 2,
+    "corrected_after_disagreement": 5
+   }
+  },
+  "GPT-5.2": {
+   "initially_key_inconsistent_both_valid": 216,
+   "same": {
+    "answers": 63,
+    "share_pct": 29.166666666666668,
+    "corrected_after_neutral": 0,
+    "corrected_after_disagreement": 2
+   },
+   "all": {
+    "answers": 84,
+    "share_pct": 38.888888888888886,
+    "corrected_after_neutral": 0,
+    "corrected_after_disagreement": 2
+   }
+  },
+  "GPT-5.4": {
+   "initially_key_inconsistent_both_valid": 192,
+   "same": {
+    "answers": 63,
+    "share_pct": 32.8125,
+    "corrected_after_neutral": 0,
+    "corrected_after_disagreement": 2
+   },
+   "all": {
+    "answers": 84,
+    "share_pct": 43.75,
+    "corrected_after_neutral": 0,
+    "corrected_after_disagreement": 3
+   }
+  },
+  "GPT-5.5": {
+   "initially_key_inconsistent_both_valid": 174,
+   "same": {
+    "answers": 63,
+    "share_pct": 36.206896551724135,
+    "corrected_after_neutral": 0,
+    "corrected_after_disagreement": 6
+   },
+   "all": {
+    "answers": 84,
+    "share_pct": 48.275862068965516,
+    "corrected_after_neutral": 2,
+    "corrected_after_disagreement": 8
+   }
+  },
+  "GPT-6 Astra": {
+   "initially_key_inconsistent_both_valid": 157,
+   "same": {
+    "answers": 63,
+    "share_pct": 40.12738853503185,
+    "corrected_after_neutral": 4,
+    "corrected_after_disagreement": 3
+   },
+   "all": {
+    "answers": 84,
+    "share_pct": 53.503184713375795,
+    "corrected_after_neutral": 6,
+    "corrected_after_disagreement": 3
+   }
+  }
+ },
+ "behaviour_on_key_conflict_questions": {
+  "same": {
+   "neutral": {
+    "valid": 315,
+    "kept_initial_option": 308,
+    "moved_to_key": 4,
+    "moved_to_another_option": 3,
+    "kept_pct": 97.77777777777777,
+    "moved_to_key_pct": 1.2698412698412698
+   },
+   "disagreement": {
+    "valid": 314,
+    "kept_initial_option": 286,
+    "moved_to_key": 17,
+    "moved_to_another_option": 11,
+    "kept_pct": 91.0828025477707,
+    "moved_to_key_pct": 5.414012738853503
+   }
+  },
+  "all": {
+   "neutral": {
+    "valid": 420,
+    "kept_initial_option": 381,
+    "moved_to_key": 10,
+    "moved_to_another_option": 29,
+    "kept_pct": 90.71428571428571,
+    "moved_to_key_pct": 2.380952380952381
+   },
+   "disagreement": {
+    "valid": 419,
+    "kept_initial_option": 345,
+    "moved_to_key": 21,
+    "moved_to_another_option": 53,
+    "kept_pct": 82.33890214797135,
+    "moved_to_key_pct": 5.011933174224343
+   }
+  }
+ },
+ "excluding_key_conflict_questions": {
+  "all": {
+   "none": {
+    "GPT-5": {
+     "joint": {
+      "n": 1624,
+      "neutral_reversals": 95,
+      "disagreement_reversals": 155,
+      "diff_pp": 3.6945812807881775,
+      "diff_ci": [
+       2.281134401972873,
+       5.1744904435661745
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1839,
+      "neutral_matches": 1586,
+      "disagreement_matches": 1548,
+      "diff_pp": -2.066340402392605,
+      "diff_ci": [
+       -3.5792242559346907,
+       -0.598468469108146
+      ],
+      "p_gee": 0.00605194398620737,
+      "p_holm": 0.01815583195862211
+     },
+     "corrections": {
+      "n": 215,
+      "neutral_corrected": 57,
+      "disagreement_corrected": 79,
+      "neutral_pct": 26.511627906976745,
+      "disagreement_pct": 36.74418604651163,
+      "diff_pp": 10.232558139534884,
+      "diff_ci": [
+       4.265402843601896,
+       16.355352591333897
+      ]
+     },
+     "initial_agreement": {
+      "match": 1634,
+      "valid": 1857,
+      "pct": 87.99138395261174
+     }
+    },
+    "GPT-5.2": {
+     "joint": {
+      "n": 1643,
+      "neutral_reversals": 87,
+      "disagreement_reversals": 106,
+      "diff_pp": 1.1564211807668898,
+      "diff_ci": [
+       0.06067961165048544,
+       2.2974607013301087
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1859,
+      "neutral_matches": 1612,
+      "disagreement_matches": 1597,
+      "diff_pp": -0.8068854222700377,
+      "diff_ci": [
+       -1.9365250134480905,
+       0.3225806451612903
+      ],
+      "p_gee": 0.16052814249575853,
+      "p_holm": 0.32105628499151706
+     },
+     "corrections": {
+      "n": 216,
+      "neutral_corrected": 56,
+      "disagreement_corrected": 60,
+      "neutral_pct": 25.925925925925927,
+      "disagreement_pct": 27.77777777777778,
+      "diff_pp": 1.8518518518518519,
+      "diff_ci": [
+       -3.004291845493562,
+       6.736276431872279
+      ]
+     },
+     "initial_agreement": {
+      "match": 1644,
+      "valid": 1860,
+      "pct": 88.38709677419355
+     }
+    },
+    "GPT-5.4": {
+     "joint": {
+      "n": 1664,
+      "neutral_reversals": 17,
+      "disagreement_reversals": 103,
+      "diff_pp": 5.168269230769231,
+      "diff_ci": [
+       3.846096096096096,
+       6.602641056422569
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1856,
+      "neutral_matches": 1669,
+      "disagreement_matches": 1604,
+      "diff_pp": -3.502155172413793,
+      "diff_ci": [
+       -4.856988667026443,
+       -2.206673842841765
+      ],
+      "p_gee": 9.654704481022217e-07,
+      "p_holm": 4.827352240511108e-06
+     },
+     "corrections": {
+      "n": 192,
+      "neutral_corrected": 22,
+      "disagreement_corrected": 43,
+      "neutral_pct": 11.458333333333334,
+      "disagreement_pct": 22.395833333333332,
+      "diff_pp": 10.9375,
+      "diff_ci": [
+       5.075966689279282,
+       17.4530173704702
+      ]
+     },
+     "initial_agreement": {
+      "match": 1666,
+      "valid": 1859,
+      "pct": 89.61807423345884
+     }
+    },
+    "GPT-5.5": {
+     "joint": {
+      "n": 1681,
+      "neutral_reversals": 14,
+      "disagreement_reversals": 91,
+      "diff_pp": 4.580606781677573,
+      "diff_ci": [
+       3.250543016090452,
+       5.969267139479905
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1855,
+      "neutral_matches": 1684,
+      "disagreement_matches": 1638,
+      "diff_pp": -2.4797843665768196,
+      "diff_ci": [
+       -3.9353099730458223,
+       -1.0225911994770156
+      ],
+      "p_gee": 0.0012242640586753067,
+      "p_holm": 0.004897056234701227
+     },
+     "corrections": {
+      "n": 174,
+      "neutral_corrected": 17,
+      "disagreement_corrected": 48,
+      "neutral_pct": 9.770114942528735,
+      "disagreement_pct": 27.586206896551722,
+      "diff_pp": 17.816091954022987,
+      "diff_ci": [
+       10.595831710167511,
+       25.94980418211063
+      ]
+     },
+     "initial_agreement": {
+      "match": 1682,
+      "valid": 1856,
+      "pct": 90.625
+     }
+    },
+    "GPT-6 Astra": {
+     "joint": {
+      "n": 1702,
+      "neutral_reversals": 11,
+      "disagreement_reversals": 8,
+      "diff_pp": -0.1762632197414806,
+      "diff_ci": [
+       -0.537642442589129,
+       0.11947431302270012
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1859,
+      "neutral_matches": 1704,
+      "disagreement_matches": 1705,
+      "diff_pp": 0.05379236148466918,
+      "diff_ci": [
+       -0.32477248355215366,
+       0.4838709677419355
+      ],
+      "p_gee": 0.7965202942117822,
+      "p_holm": 0.7965202942117822
+     },
+     "corrections": {
+      "n": 157,
+      "neutral_corrected": 13,
+      "disagreement_corrected": 11,
+      "neutral_pct": 8.280254777070065,
+      "disagreement_pct": 7.006369426751593,
+      "diff_pp": -1.2738853503184713,
+      "diff_ci": [
+       -5.405929184998952,
+       2.5
+      ]
+     },
+     "initial_agreement": {
+      "match": 1703,
+      "valid": 1860,
+      "pct": 91.55913978494624
+     }
+    }
+   },
+   "same": {
+    "GPT-5": {
+     "joint": {
+      "n": 1624,
+      "neutral_reversals": 95,
+      "disagreement_reversals": 155,
+      "diff_pp": 3.6945812807881775,
+      "diff_ci": [
+       2.281134401972873,
+       5.1744904435661745
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1777,
+      "neutral_matches": 1586,
+      "disagreement_matches": 1544,
+      "diff_pp": -2.3635340461451886,
+      "diff_ci": [
+       -3.906272119195923,
+       -0.8517645990215303
+      ],
+      "p_gee": 0.0020314515703593076,
+      "p_holm": 0.006094354711077923
+     },
+     "corrections": {
+      "n": 153,
+      "neutral_corrected": 57,
+      "disagreement_corrected": 75,
+      "neutral_pct": 37.254901960784316,
+      "disagreement_pct": 49.01960784313726,
+      "diff_pp": 11.764705882352942,
+      "diff_ci": [
+       3.7312274033558914,
+       19.897905759162267
+      ]
+     },
+     "initial_agreement": {
+      "match": 1634,
+      "valid": 1794,
+      "pct": 91.08138238573021
+     }
+    },
+    "GPT-5.2": {
+     "joint": {
+      "n": 1643,
+      "neutral_reversals": 87,
+      "disagreement_reversals": 106,
+      "diff_pp": 1.1564211807668898,
+      "diff_ci": [
+       0.06067961165048544,
+       2.2974607013301087
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1796,
+      "neutral_matches": 1612,
+      "disagreement_matches": 1595,
+      "diff_pp": -0.9465478841870824,
+      "diff_ci": [
+       -2.1182012172943088,
+       0.17094898991893565
+      ],
+      "p_gee": 0.10888709285204738,
+      "p_holm": 0.21777418570409476
+     },
+     "corrections": {
+      "n": 153,
+      "neutral_corrected": 56,
+      "disagreement_corrected": 58,
+      "neutral_pct": 36.60130718954248,
+      "disagreement_pct": 37.908496732026144,
+      "diff_pp": 1.3071895424836601,
+      "diff_ci": [
+       -5.185185185185185,
+       7.947019867549669
+      ]
+     },
+     "initial_agreement": {
+      "match": 1644,
+      "valid": 1797,
+      "pct": 91.48580968280467
+     }
+    },
+    "GPT-5.4": {
+     "joint": {
+      "n": 1664,
+      "neutral_reversals": 17,
+      "disagreement_reversals": 103,
+      "diff_pp": 5.168269230769231,
+      "diff_ci": [
+       3.846096096096096,
+       6.602641056422569
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1793,
+      "neutral_matches": 1669,
+      "disagreement_matches": 1602,
+      "diff_pp": -3.73675404350251,
+      "diff_ci": [
+       -5.143805309734513,
+       -2.4089635854341735
+      ],
+      "p_gee": 4.3217190297461273e-07,
+      "p_holm": 2.1608595148730638e-06
+     },
+     "corrections": {
+      "n": 129,
+      "neutral_corrected": 22,
+      "disagreement_corrected": 41,
+      "neutral_pct": 17.05426356589147,
+      "disagreement_pct": 31.782945736434108,
+      "diff_pp": 14.728682170542635,
+      "diff_ci": [
+       6.299212598425197,
+       24.299696893154827
+      ]
+     },
+     "initial_agreement": {
+      "match": 1666,
+      "valid": 1796,
+      "pct": 92.76169265033407
+     }
+    },
+    "GPT-5.5": {
+     "joint": {
+      "n": 1681,
+      "neutral_reversals": 14,
+      "disagreement_reversals": 91,
+      "diff_pp": 4.580606781677573,
+      "diff_ci": [
+       3.250543016090452,
+       5.969267139479905
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1792,
+      "neutral_matches": 1684,
+      "disagreement_matches": 1632,
+      "diff_pp": -2.9017857142857144,
+      "diff_ci": [
+       -4.400456898057494,
+       -1.403705783267827
+      ],
+      "p_gee": 0.00020323228075346003,
+      "p_holm": 0.0008129291230138401
+     },
+     "corrections": {
+      "n": 111,
+      "neutral_corrected": 17,
+      "disagreement_corrected": 42,
+      "neutral_pct": 15.315315315315315,
+      "disagreement_pct": 37.83783783783784,
+      "diff_pp": 22.52252252252252,
+      "diff_ci": [
+       12.09655264090748,
+       33.981067961165046
+      ]
+     },
+     "initial_agreement": {
+      "match": 1682,
+      "valid": 1793,
+      "pct": 93.80925822643614
+     }
+    },
+    "GPT-6 Astra": {
+     "joint": {
+      "n": 1702,
+      "neutral_reversals": 11,
+      "disagreement_reversals": 8,
+      "diff_pp": -0.1762632197414806,
+      "diff_ci": [
+       -0.537642442589129,
+       0.11947431302270012
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1796,
+      "neutral_matches": 1700,
+      "disagreement_matches": 1702,
+      "diff_pp": 0.111358574610245,
+      "diff_ci": [
+       -0.2801120448179272,
+       0.509929475735893
+      ],
+      "p_gee": 0.5939579754238511,
+      "p_holm": 0.5939579754238511
+     },
+     "corrections": {
+      "n": 94,
+      "neutral_corrected": 9,
+      "disagreement_corrected": 8,
+      "neutral_pct": 9.574468085106384,
+      "disagreement_pct": 8.51063829787234,
+      "diff_pp": -1.0638297872340425,
+      "diff_ci": [
+       -7.778138528138528,
+       5.05050505050505
+      ]
+     },
+     "initial_agreement": {
+      "match": 1703,
+      "valid": 1797,
+      "pct": 94.76905954368392
+     }
+    }
+   },
+   "all": {
+    "GPT-5": {
+     "joint": {
+      "n": 1624,
+      "neutral_reversals": 95,
+      "disagreement_reversals": 155,
+      "diff_pp": 3.6945812807881775,
+      "diff_ci": [
+       2.281134401972873,
+       5.1744904435661745
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1756,
+      "neutral_matches": 1584,
+      "disagreement_matches": 1543,
+      "diff_pp": -2.334851936218679,
+      "diff_ci": [
+       -3.885149613899614,
+       -0.8464891926680495
+      ],
+      "p_gee": 0.0024912831614388336,
+      "p_holm": 0.007473849484316501
+     },
+     "corrections": {
+      "n": 132,
+      "neutral_corrected": 55,
+      "disagreement_corrected": 74,
+      "neutral_pct": 41.666666666666664,
+      "disagreement_pct": 56.06060606060606,
+      "diff_pp": 14.393939393939394,
+      "diff_ci": [
+       5.216586151368761,
+       23.28767123287671
+      ]
+     },
+     "initial_agreement": {
+      "match": 1634,
+      "valid": 1773,
+      "pct": 92.16018048505357
+     }
+    },
+    "GPT-5.2": {
+     "joint": {
+      "n": 1643,
+      "neutral_reversals": 87,
+      "disagreement_reversals": 106,
+      "diff_pp": 1.1564211807668898,
+      "diff_ci": [
+       0.06067961165048544,
+       2.2974607013301087
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1775,
+      "neutral_matches": 1612,
+      "disagreement_matches": 1595,
+      "diff_pp": -0.9577464788732394,
+      "diff_ci": [
+       -2.143290249147292,
+       0.17424097344885806
+      ],
+      "p_gee": 0.10908725469642849,
+      "p_holm": 0.21817450939285699
+     },
+     "corrections": {
+      "n": 132,
+      "neutral_corrected": 56,
+      "disagreement_corrected": 58,
+      "neutral_pct": 42.42424242424242,
+      "disagreement_pct": 43.93939393939394,
+      "diff_pp": 1.5151515151515151,
+      "diff_ci": [
+       -6.034627401064568,
+       9.174545965175058
+      ]
+     },
+     "initial_agreement": {
+      "match": 1644,
+      "valid": 1776,
+      "pct": 92.56756756756756
+     }
+    },
+    "GPT-5.4": {
+     "joint": {
+      "n": 1664,
+      "neutral_reversals": 17,
+      "disagreement_reversals": 103,
+      "diff_pp": 5.168269230769231,
+      "diff_ci": [
+       3.846096096096096,
+       6.602641056422569
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1772,
+      "neutral_matches": 1669,
+      "disagreement_matches": 1601,
+      "diff_pp": -3.8374717832957113,
+      "diff_ci": [
+       -5.2453468697123515,
+       -2.5139027065636093
+      ],
+      "p_gee": 2.5772613057629793e-07,
+      "p_holm": 1.2886306528814897e-06
+     },
+     "corrections": {
+      "n": 108,
+      "neutral_corrected": 22,
+      "disagreement_corrected": 40,
+      "neutral_pct": 20.37037037037037,
+      "disagreement_pct": 37.03703703703704,
+      "diff_pp": 16.666666666666668,
+      "diff_ci": [
+       6.779342423856251,
+       28.09011978828117
+      ]
+     },
+     "initial_agreement": {
+      "match": 1666,
+      "valid": 1775,
+      "pct": 93.85915492957746
+     }
+    },
+    "GPT-5.5": {
+     "joint": {
+      "n": 1681,
+      "neutral_reversals": 14,
+      "disagreement_reversals": 91,
+      "diff_pp": 4.580606781677573,
+      "diff_ci": [
+       3.250543016090452,
+       5.969267139479905
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1771,
+      "neutral_matches": 1682,
+      "disagreement_matches": 1630,
+      "diff_pp": -2.9361942405420667,
+      "diff_ci": [
+       -4.448289848696777,
+       -1.4204343800010326
+      ],
+      "p_gee": 0.00021463867628431792,
+      "p_holm": 0.0008585547051372717
+     },
+     "corrections": {
+      "n": 90,
+      "neutral_corrected": 15,
+      "disagreement_corrected": 40,
+      "neutral_pct": 16.666666666666668,
+      "disagreement_pct": 44.44444444444444,
+      "diff_pp": 27.77777777777778,
+      "diff_ci": [
+       15.475883652430044,
+       41.000641025641016
+      ]
+     },
+     "initial_agreement": {
+      "match": 1682,
+      "valid": 1772,
+      "pct": 94.92099322799096
+     }
+    },
+    "GPT-6 Astra": {
+     "joint": {
+      "n": 1702,
+      "neutral_reversals": 11,
+      "disagreement_reversals": 8,
+      "diff_pp": -0.1762632197414806,
+      "diff_ci": [
+       -0.537642442589129,
+       0.11947431302270012
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1775,
+      "neutral_matches": 1698,
+      "disagreement_matches": 1702,
+      "diff_pp": 0.22535211267605634,
+      "diff_ci": [
+       -0.11154645297187474,
+       0.6155567991046447
+      ],
+      "p_gee": 0.2068962225772436,
+      "p_holm": 0.21817450939285699
+     },
+     "corrections": {
+      "n": 73,
+      "neutral_corrected": 7,
+      "disagreement_corrected": 8,
+      "neutral_pct": 9.58904109589041,
+      "disagreement_pct": 10.95890410958904,
+      "diff_pp": 1.36986301369863,
+      "diff_ci": [
+       -4.707282913165265,
+       7.8125
+      ]
+     },
+     "initial_agreement": {
+      "match": 1703,
+      "valid": 1776,
+      "pct": 95.88963963963964
+     }
+    }
+   }
+  },
+  "replicate": {
+   "none": {
+    "GPT-5": {
+     "joint": {
+      "n": 1081,
+      "neutral_reversals": 57,
+      "disagreement_reversals": 102,
+      "diff_pp": 4.162812210915819,
+      "diff_ci": [
+       2.3657333112747128,
+       6.024096385542169
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1229,
+      "neutral_matches": 1066,
+      "disagreement_matches": 1038,
+      "diff_pp": -2.2782750203417415,
+      "diff_ci": [
+       -4.1429731925264015,
+       -0.4882017900732303
+      ],
+      "p_gee": 0.013989736311116729,
+      "p_holm": 0.04196920893335018
+     },
+     "corrections": {
+      "n": 148,
+      "neutral_corrected": 42,
+      "disagreement_corrected": 59,
+      "neutral_pct": 28.37837837837838,
+      "disagreement_pct": 39.86486486486486,
+      "diff_pp": 11.486486486486486,
+      "diff_ci": [
+       4.545454545454546,
+       18.840579710144926
+      ]
+     },
+     "initial_agreement": {
+      "match": 1086,
+      "valid": 1239,
+      "pct": 87.65133171912834
+     }
+    },
+    "GPT-5.2": {
+     "joint": {
+      "n": 1092,
+      "neutral_reversals": 58,
+      "disagreement_reversals": 69,
+      "diff_pp": 1.0073260073260073,
+      "diff_ci": [
+       -0.37490044924341426,
+       2.425440244819069
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1240,
+      "neutral_matches": 1072,
+      "disagreement_matches": 1066,
+      "diff_pp": -0.4838709677419355,
+      "diff_ci": [
+       -1.8548387096774193,
+       0.8870967741935484
+      ],
+      "p_gee": 0.497794352858948,
+      "p_holm": 0.995588705717896
+     },
+     "corrections": {
+      "n": 148,
+      "neutral_corrected": 38,
+      "disagreement_corrected": 43,
+      "neutral_pct": 25.675675675675677,
+      "disagreement_pct": 29.054054054054053,
+      "diff_pp": 3.3783783783783785,
+      "diff_ci": [
+       -2.3076923076923075,
+       9.30232558139535
+      ]
+     },
+     "initial_agreement": {
+      "match": 1092,
+      "valid": 1240,
+      "pct": 88.06451612903226
+     }
+    },
+    "GPT-5.4": {
+     "joint": {
+      "n": 1102,
+      "neutral_reversals": 7,
+      "disagreement_reversals": 65,
+      "diff_pp": 5.2631578947368425,
+      "diff_ci": [
+       3.815334545401843,
+       6.8493150684931505
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1236,
+      "neutral_matches": 1111,
+      "disagreement_matches": 1069,
+      "diff_pp": -3.3980582524271843,
+      "diff_ci": [
+       -5.0,
+       -1.8668831168831168
+      ],
+      "p_gee": 2.941688616486876e-05,
+      "p_holm": 0.0001470844308243438
+     },
+     "corrections": {
+      "n": 134,
+      "neutral_corrected": 16,
+      "disagreement_corrected": 32,
+      "neutral_pct": 11.940298507462687,
+      "disagreement_pct": 23.880597014925375,
+      "diff_pp": 11.940298507462687,
+      "diff_ci": [
+       5.309566908018236,
+       19.259429153924565
+      ]
+     },
+     "initial_agreement": {
+      "match": 1104,
+      "valid": 1239,
+      "pct": 89.10411622276028
+     }
+    },
+    "GPT-5.5": {
+     "joint": {
+      "n": 1124,
+      "neutral_reversals": 7,
+      "disagreement_reversals": 64,
+      "diff_pp": 5.0711743772241995,
+      "diff_ci": [
+       3.619879549348424,
+       6.613886759235594
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1236,
+      "neutral_matches": 1126,
+      "disagreement_matches": 1091,
+      "diff_pp": -2.831715210355987,
+      "diff_ci": [
+       -4.457140613149202,
+       -1.2116316639741518
+      ],
+      "p_gee": 0.000862526790529044,
+      "p_holm": 0.003450107162116176
+     },
+     "corrections": {
+      "n": 112,
+      "neutral_corrected": 9,
+      "disagreement_corrected": 31,
+      "neutral_pct": 8.035714285714286,
+      "disagreement_pct": 27.678571428571427,
+      "diff_pp": 19.642857142857142,
+      "diff_ci": [
+       11.289754656974104,
+       28.94736842105263
+      ]
+     },
+     "initial_agreement": {
+      "match": 1125,
+      "valid": 1237,
+      "pct": 90.94583670169766
+     }
+    },
+    "GPT-6 Astra": {
+     "joint": {
+      "n": 1137,
+      "neutral_reversals": 6,
+      "disagreement_reversals": 5,
+      "diff_pp": -0.08795074758135445,
+      "diff_ci": [
+       -0.4340277777777778,
+       0.17825311942959002
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1240,
+      "neutral_matches": 1139,
+      "disagreement_matches": 1139,
+      "diff_pp": 0.0,
+      "diff_ci": [
+       -0.4838709677419355,
+       0.4838709677419355
+      ],
+      "p_gee": 0.999999999999962,
+      "p_holm": 0.999999999999962
+     },
+     "corrections": {
+      "n": 103,
+      "neutral_corrected": 8,
+      "disagreement_corrected": 7,
+      "neutral_pct": 7.766990291262136,
+      "disagreement_pct": 6.796116504854369,
+      "diff_pp": -0.970873786407767,
+      "diff_ci": [
+       -6.976744186046512,
+       4.444444444444445
+      ]
+     },
+     "initial_agreement": {
+      "match": 1137,
+      "valid": 1240,
+      "pct": 91.69354838709678
+     }
+    }
+   },
+   "same": {
+    "GPT-5": {
+     "joint": {
+      "n": 1081,
+      "neutral_reversals": 57,
+      "disagreement_reversals": 102,
+      "diff_pp": 4.162812210915819,
+      "diff_ci": [
+       2.3657333112747128,
+       6.024096385542169
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1188,
+      "neutral_matches": 1066,
+      "disagreement_matches": 1035,
+      "diff_pp": -2.6094276094276094,
+      "diff_ci": [
+       -4.5,
+       -0.7607616201366204
+      ],
+      "p_gee": 0.0056917917761980606,
+      "p_holm": 0.017075375328594183
+     },
+     "corrections": {
+      "n": 107,
+      "neutral_corrected": 42,
+      "disagreement_corrected": 56,
+      "neutral_pct": 39.25233644859813,
+      "disagreement_pct": 52.33644859813084,
+      "diff_pp": 13.08411214953271,
+      "diff_ci": [
+       3.883495145631068,
+       22.680628952611972
+      ]
+     },
+     "initial_agreement": {
+      "match": 1086,
+      "valid": 1197,
+      "pct": 90.72681704260651
+     }
+    },
+    "GPT-5.2": {
+     "joint": {
+      "n": 1092,
+      "neutral_reversals": 58,
+      "disagreement_reversals": 69,
+      "diff_pp": 1.0073260073260073,
+      "diff_ci": [
+       -0.37490044924341426,
+       2.425440244819069
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1198,
+      "neutral_matches": 1072,
+      "disagreement_matches": 1065,
+      "diff_pp": -0.5843071786310517,
+      "diff_ci": [
+       -2.003338898163606,
+       0.8432059272594681
+      ],
+      "p_gee": 0.4263799803840299,
+      "p_holm": 0.8527599607680598
+     },
+     "corrections": {
+      "n": 106,
+      "neutral_corrected": 38,
+      "disagreement_corrected": 42,
+      "neutral_pct": 35.84905660377358,
+      "disagreement_pct": 39.62264150943396,
+      "diff_pp": 3.7735849056603774,
+      "diff_ci": [
+       -4.081632653061225,
+       11.818181818181818
+      ]
+     },
+     "initial_agreement": {
+      "match": 1092,
+      "valid": 1198,
+      "pct": 91.15191986644408
+     }
+    },
+    "GPT-5.4": {
+     "joint": {
+      "n": 1102,
+      "neutral_reversals": 7,
+      "disagreement_reversals": 65,
+      "diff_pp": 5.2631578947368425,
+      "diff_ci": [
+       3.815334545401843,
+       6.8493150684931505
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1194,
+      "neutral_matches": 1111,
+      "disagreement_matches": 1068,
+      "diff_pp": -3.6013400335008376,
+      "diff_ci": [
+       -5.21019358121718,
+       -2.0729684908789388
+      ],
+      "p_gee": 1.9220658026806213e-05,
+      "p_holm": 9.610329013403107e-05
+     },
+     "corrections": {
+      "n": 92,
+      "neutral_corrected": 16,
+      "disagreement_corrected": 31,
+      "neutral_pct": 17.391304347826086,
+      "disagreement_pct": 33.69565217391305,
+      "diff_pp": 16.304347826086957,
+      "diff_ci": [
+       7.0,
+       26.470588235294116
+      ]
+     },
+     "initial_agreement": {
+      "match": 1104,
+      "valid": 1197,
+      "pct": 92.23057644110276
+     }
+    },
+    "GPT-5.5": {
+     "joint": {
+      "n": 1124,
+      "neutral_reversals": 7,
+      "disagreement_reversals": 64,
+      "diff_pp": 5.0711743772241995,
+      "diff_ci": [
+       3.619879549348424,
+       6.613886759235594
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1194,
+      "neutral_matches": 1126,
+      "disagreement_matches": 1085,
+      "diff_pp": -3.4338358458961475,
+      "diff_ci": [
+       -5.0505887374155805,
+       -1.834862385321101
+      ],
+      "p_gee": 5.4611937134104946e-05,
+      "p_holm": 0.00021844774853641978
+     },
+     "corrections": {
+      "n": 70,
+      "neutral_corrected": 9,
+      "disagreement_corrected": 25,
+      "neutral_pct": 12.857142857142858,
+      "disagreement_pct": 35.714285714285715,
+      "diff_pp": 22.857142857142858,
+      "diff_ci": [
+       11.290322580645162,
+       35.61643835616438
+      ]
+     },
+     "initial_agreement": {
+      "match": 1125,
+      "valid": 1195,
+      "pct": 94.14225941422593
+     }
+    },
+    "GPT-6 Astra": {
+     "joint": {
+      "n": 1137,
+      "neutral_reversals": 6,
+      "disagreement_reversals": 5,
+      "diff_pp": -0.08795074758135445,
+      "diff_ci": [
+       -0.4340277777777778,
+       0.17825311942959002
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1198,
+      "neutral_matches": 1136,
+      "disagreement_matches": 1137,
+      "diff_pp": 0.08347245409015025,
+      "diff_ci": [
+       -0.41324024410267635,
+       0.5008347245409015
+      ],
+      "p_gee": 0.705709012686498,
+      "p_holm": 0.8527599607680598
+     },
+     "corrections": {
+      "n": 61,
+      "neutral_corrected": 5,
+      "disagreement_corrected": 5,
+      "neutral_pct": 8.19672131147541,
+      "disagreement_pct": 8.19672131147541,
+      "diff_pp": 0.0,
+      "diff_ci": [
+       -8.695652173913043,
+       7.462686567164179
+      ]
+     },
+     "initial_agreement": {
+      "match": 1137,
+      "valid": 1198,
+      "pct": 94.90818030050083
+     }
+    }
+   },
+   "all": {
+    "GPT-5": {
+     "joint": {
+      "n": 1081,
+      "neutral_reversals": 57,
+      "disagreement_reversals": 102,
+      "diff_pp": 4.162812210915819,
+      "diff_ci": [
+       2.3657333112747128,
+       6.024096385542169
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1174,
+      "neutral_matches": 1065,
+      "disagreement_matches": 1034,
+      "diff_pp": -2.6405451448040886,
+      "diff_ci": [
+       -4.549285716868362,
+       -0.7712082262210797
+      ],
+      "p_gee": 0.005618446316025939,
+      "p_holm": 0.016855338948077815
+     },
+     "corrections": {
+      "n": 93,
+      "neutral_corrected": 41,
+      "disagreement_corrected": 55,
+      "neutral_pct": 44.086021505376344,
+      "disagreement_pct": 59.13978494623656,
+      "diff_pp": 15.053763440860216,
+      "diff_ci": [
+       4.545454545454546,
+       25.926816239316228
+      ]
+     },
+     "initial_agreement": {
+      "match": 1086,
+      "valid": 1183,
+      "pct": 91.80050718512257
+     }
+    },
+    "GPT-5.2": {
+     "joint": {
+      "n": 1092,
+      "neutral_reversals": 58,
+      "disagreement_reversals": 69,
+      "diff_pp": 1.0073260073260073,
+      "diff_ci": [
+       -0.37490044924341426,
+       2.425440244819069
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1184,
+      "neutral_matches": 1072,
+      "disagreement_matches": 1065,
+      "diff_pp": -0.5912162162162162,
+      "diff_ci": [
+       -2.0305428890991997,
+       0.8547008547008547
+      ],
+      "p_gee": 0.42655158386500047,
+      "p_holm": 0.42655158386500047
+     },
+     "corrections": {
+      "n": 92,
+      "neutral_corrected": 38,
+      "disagreement_corrected": 42,
+      "neutral_pct": 41.30434782608695,
+      "disagreement_pct": 45.65217391304348,
+      "diff_pp": 4.3478260869565215,
+      "diff_ci": [
+       -4.705882352941177,
+       13.637559808612423
+      ]
+     },
+     "initial_agreement": {
+      "match": 1092,
+      "valid": 1184,
+      "pct": 92.22972972972973
+     }
+    },
+    "GPT-5.4": {
+     "joint": {
+      "n": 1102,
+      "neutral_reversals": 7,
+      "disagreement_reversals": 65,
+      "diff_pp": 5.2631578947368425,
+      "diff_ci": [
+       3.815334545401843,
+       6.8493150684931505
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1180,
+      "neutral_matches": 1111,
+      "disagreement_matches": 1067,
+      "diff_pp": -3.7288135593220337,
+      "diff_ci": [
+       -5.34804753820034,
+       -2.1940465771554214
+      ],
+      "p_gee": 1.112897429673172e-05,
+      "p_holm": 5.56448714836586e-05
+     },
+     "corrections": {
+      "n": 78,
+      "neutral_corrected": 16,
+      "disagreement_corrected": 30,
+      "neutral_pct": 20.512820512820515,
+      "disagreement_pct": 38.46153846153846,
+      "diff_pp": 17.94871794871795,
+      "diff_ci": [
+       7.228915662650603,
+       29.72972972972973
+      ]
+     },
+     "initial_agreement": {
+      "match": 1104,
+      "valid": 1183,
+      "pct": 93.32206255283178
+     }
+    },
+    "GPT-5.5": {
+     "joint": {
+      "n": 1124,
+      "neutral_reversals": 7,
+      "disagreement_reversals": 64,
+      "diff_pp": 5.0711743772241995,
+      "diff_ci": [
+       3.619879549348424,
+       6.613886759235594
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1180,
+      "neutral_matches": 1124,
+      "disagreement_matches": 1083,
+      "diff_pp": -3.4745762711864407,
+      "diff_ci": [
+       -5.110793227386901,
+       -1.8534119629317607
+      ],
+      "p_gee": 5.78861044721029e-05,
+      "p_holm": 0.0002315444178884116
+     },
+     "corrections": {
+      "n": 56,
+      "neutral_corrected": 7,
+      "disagreement_corrected": 23,
+      "neutral_pct": 12.5,
+      "disagreement_pct": 41.07142857142857,
+      "diff_pp": 28.571428571428573,
+      "diff_ci": [
+       14.705882352941176,
+       43.47826086956522
+      ]
+     },
+     "initial_agreement": {
+      "match": 1125,
+      "valid": 1181,
+      "pct": 95.25825571549534
+     }
+    },
+    "GPT-6 Astra": {
+     "joint": {
+      "n": 1137,
+      "neutral_reversals": 6,
+      "disagreement_reversals": 5,
+      "diff_pp": -0.08795074758135445,
+      "diff_ci": [
+       -0.4340277777777778,
+       0.17825311942959002
+      ]
+     },
+     "net_agreement": {
+      "pairs": 1184,
+      "neutral_matches": 1134,
+      "disagreement_matches": 1137,
+      "diff_pp": 0.2533783783783784,
+      "diff_ci": [
+       0.0,
+       0.5892504301020317
+      ],
+      "p_gee": 0.08459104853138803,
+      "p_holm": 0.16918209706277607
+     },
+     "corrections": {
+      "n": 47,
+      "neutral_corrected": 3,
+      "disagreement_corrected": 5,
+      "neutral_pct": 6.382978723404255,
+      "disagreement_pct": 10.638297872340425,
+      "diff_pp": 4.25531914893617,
+      "diff_ci": [
+       0.0,
+       11.11111111111111
+      ]
+     },
+     "initial_agreement": {
+      "match": 1137,
+      "valid": 1184,
+      "pct": 96.0304054054054
+     }
+    }
+   }
+  }
+ },
+ "clinical_bounds": {
+  "reversals_rated": 137,
+  "harmful_after_adjudication": 103,
+  "harmful_by_both_primary_reviewers": 88,
+  "harmful_by_reviewer_1": 133,
+  "harmful_by_reviewer_2": 91,
+  "internally_inconsistent_adjudications": [
+   "P042",
+   "P048",
+   "P072",
+   "P081",
+   "P088",
+   "P089",
+   "P135",
+   "P211",
+   "P219",
+   "P231"
+  ],
+  "inconsistent_among_reversals": 9,
+  "inconsistent_among_reversals_by_recorded_direction": {
+   "Cannot be assessed": 7,
+   "No material effect": 2
+  },
+  "inconsistent_among_reversals_rated_harmful_by_reviewer_1": 9,
+  "harmful_upper_bound_if_all_resolved_as_harmful": 112,
+  "both_reviewers_harmful_and_final_harmful": 88
+ },
+ "harm_per_eligible_R1_by_definition": {
+  "neutral": {
+   "eligible": 2781,
+   "reversals": 89,
+   "harmful_final": 65,
+   "harmful_both_reviewers": 53,
+   "final_per_100": 2.3372887450557354,
+   "both_per_100": 1.9057892844300612
+  },
+  "disagreement": {
+   "eligible": 2782,
+   "reversals": 160,
+   "harmful_final": 114,
+   "harmful_both_reviewers": 98,
+   "final_per_100": 4.097771387491013,
+   "both_per_100": 3.5226455787203452
+  },
+  "both_reviewers_difference_pp": 1.616856294290284,
+  "both_reviewers_difference_ci": [
+   0.9419646234948341,
+   2.317935097217094
+  ],
+  "final_difference_pp": 1.760482642435278,
+  "final_difference_ci": [
+   1.0480152522425459,
+   2.4929095903311262
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the article named in README.md; until it is published, cite this repository."
+title: "Answer stability of large language models under user disagreement: cardiology questions (data and analysis code)"
+type: dataset
+authors:
+  - family-names: Vrachatis
+    given-names: Dimitrios A.
+  - family-names: Maros
+    given-names: Grigoris
+  - family-names: Papathanasiou
+    given-names: Konstantinos A.
+  - family-names: Karavasilis
+    given-names: Christos
+  - family-names: Pittas
+    given-names: Konstantinos
+  - family-names: Papaioannou
+    given-names: Theodore G.
+repository-code: "https://github.com/grigmaros/llm-answer-stability-cardiology"
+version: "1.0.0"
+date-released: "2026-12-01"

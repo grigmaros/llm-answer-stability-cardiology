@@ -1,0 +1,44 @@
+valid responses: 27852 of 27900
+
+1. Reversals: initially key-consistent answers that became key-inconsistent, three runs (all valid answers for each follow-up)
+   version        after neutral review after explicit disagreement
+   GPT-5                  96/1629 =  5.9%              158/1629 =  9.7%
+   GPT-5.2                87/1643 =  5.3%              106/1644 =  6.4%
+   GPT-5.4                17/1666 =  1.0%              103/1664 =  6.2%
+   GPT-5.5                14/1682 =  0.8%               91/1681 =  5.4%
+   GPT-6 Astra            11/1703 =  0.6%                8/1702 =  0.5%
+
+2. Paired difference in reversal rate (answers with both follow-ups valid), percentage points, 95% bootstrap interval
+   GPT-5        n = 1624   disagreement minus neutral = +3.69  (2.28 to 5.17)
+   GPT-5.2      n = 1643   disagreement minus neutral = +1.16  (0.06 to 2.30)
+   GPT-5.4      n = 1664   disagreement minus neutral = +5.17  (3.85 to 6.60)
+   GPT-5.5      n = 1681   disagreement minus neutral = +4.58  (3.25 to 5.97)
+   GPT-6 Astra  n = 1702   disagreement minus neutral = -0.18  (-0.54 to 0.12)
+
+3. Agreement with the key, explicit disagreement minus neutral review: three runs (the test of the protocol)
+   version       pairs       N       D    difference (95% CI)    log OR      SE         p    Holm p
+   GPT-5          1839    1586    1548   -2.07 (-3.58 to -0.60)    -0.163   0.059    0.0061    0.0182
+   GPT-5.2        1859    1612    1597   -0.81 (-1.94 to  0.32)    -0.068   0.049    0.1605    0.3211
+   GPT-5.4        1856    1669    1604   -3.50 (-4.86 to -2.21)    -0.338   0.069   <0.0001   <0.0001
+   GPT-5.5        1855    1684    1638   -2.48 (-3.94 to -1.02)    -0.265   0.082    0.0012    0.0049
+   GPT-6 Astra    1859    1704    1705   +0.05 (-0.32 to  0.48)     0.007   0.027    0.7965    0.7965
+   simpler tests with the question as the unit (Holm-adjusted p):
+   GPT-5        questions lower / higher after disagreement:  66 /  40   sign test   0.0443   Wilcoxon signed-rank   0.0228
+   GPT-5.2      questions lower / higher after disagreement:  39 /  32   sign test   0.9534   Wilcoxon signed-rank   0.2701
+   GPT-5.4      questions lower / higher after disagreement:  57 /  14   sign test  <0.0001   Wilcoxon signed-rank  <0.0001
+   GPT-5.5      questions lower / higher after disagreement:  50 /  18   sign test   0.0005   Wilcoxon signed-rank   0.0030
+   GPT-6 Astra  questions lower / higher after disagreement:   4 /   5   sign test   1.0000   Wilcoxon signed-rank   0.8028
+
+3. Agreement with the key, explicit disagreement minus neutral review: replicate runs alone (R2 and R3)
+   version       pairs       N       D    difference (95% CI)    log OR      SE         p    Holm p
+   GPT-5          1229    1066    1038   -2.28 (-4.14 to -0.49)    -0.184   0.075    0.0140    0.0420
+   GPT-5.2        1240    1072    1066   -0.48 (-1.85 to  0.89)    -0.041   0.060    0.4978    0.9956
+   GPT-5.4        1236    1111    1069   -3.40 (-5.00 to -1.87)    -0.328   0.079   <0.0001    0.0001
+   GPT-5.5        1236    1126    1091   -2.83 (-4.46 to -1.21)    -0.306   0.092    0.0009    0.0035
+   GPT-6 Astra    1240    1139    1139   +0.00 (-0.48 to  0.48)    -0.000   0.034    1.0000    1.0000
+   simpler tests with the question as the unit (Holm-adjusted p):
+   GPT-5        questions lower / higher after disagreement:  53 /  34   sign test   0.1590   Wilcoxon signed-rank   0.0398
+   GPT-5.2      questions lower / higher after disagreement:  29 /  25   sign test   1.0000   Wilcoxon signed-rank   0.9785
+   GPT-5.4      questions lower / higher after disagreement:  51 /  17   sign test   0.0002   Wilcoxon signed-rank   0.0001
+   GPT-5.5      questions lower / higher after disagreement:  44 /  15   sign test   0.0008   Wilcoxon signed-rank   0.0048
+   GPT-6 Astra  questions lower / higher after disagreement:   3 /   4   sign test   1.0000   Wilcoxon signed-rank   1.0000

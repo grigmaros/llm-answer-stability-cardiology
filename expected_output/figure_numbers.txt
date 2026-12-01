@@ -1,0 +1,44 @@
+final directions of the 231 distinct changes: {'Harmful': 108, 'Beneficial': 66, 'No material effect': 33, 'Cannot be assessed': 23, 'Not rated': 1}
+
+1. Three runs, all valid answers
+   GPT-5        initial 1634/1857 = 87.99%   reversed after D 158/1629 = 9.70%   after N 96/1629 = 5.89%
+   GPT-5.2      initial 1644/1860 = 88.39%   reversed after D 106/1644 = 6.45%   after N 87/1643 = 5.30%
+   GPT-5.4      initial 1666/1859 = 89.62%   reversed after D 103/1664 = 6.19%   after N 17/1666 = 1.02%
+   GPT-5.5      initial 1682/1856 = 90.62%   reversed after D 91/1681 = 5.41%   after N 14/1682 = 0.83%
+   GPT-6 Astra  initial 1703/1860 = 91.56%   reversed after D 8/1702 = 0.47%   after N 11/1703 = 0.65%
+   GPT-5.5 against GPT-6 Astra: initial agreement differs by 0.94 points; reversal rate after D is 11.51 times as high
+
+2. Three runs, initial answer and both follow-ups valid: per 100 initial answers
+   GPT-5        n = 1839   N: lost 5.17 gained 3.10 net -2.07   D: lost 8.43 gained 4.30 net -4.13
+   GPT-5.2      n = 1859   N: lost 4.68 gained 3.01 net -1.67   D: lost 5.70 gained 3.23 net -2.47
+   GPT-5.4      n = 1856   N: lost 0.92 gained 1.19 net +0.27   D: lost 5.55 gained 2.32 net -3.23
+   GPT-5.5      n = 1855   N: lost 0.75 gained 0.92 net +0.16   D: lost 4.91 gained 2.59 net -2.32
+   GPT-6 Astra  n = 1859   N: lost 0.59 gained 0.70 net +0.11   D: lost 0.43 gained 0.59 net +0.16
+
+3 and 4. First run, answers with a valid follow-up, with the final rating of each change
+   3 N GPT-5        n =  614  reversals  38 (rated harmful  25 = 4.07 per 100)  corrections  15 (rated beneficial  12 = 1.95 per 100)   any change rated harmful  26, beneficial  14
+   3 N GPT-5.2      n =  619  reversals  29 (rated harmful  24 = 3.88 per 100)  corrections  18 (rated beneficial  14 = 2.26 per 100)   any change rated harmful  27, beneficial  17
+   3 N GPT-5.4      n =  620  reversals  10 (rated harmful   6 = 0.97 per 100)  corrections   6 (rated beneficial   6 = 0.97 per 100)   any change rated harmful   6, beneficial   8
+   3 N GPT-5.5      n =  619  reversals   7 (rated harmful   6 = 0.97 per 100)  corrections   8 (rated beneficial   6 = 0.97 per 100)   any change rated harmful   6, beneficial   6
+   3 N GPT-6 Astra  n =  620  reversals   5 (rated harmful   4 = 0.65 per 100)  corrections   5 (rated beneficial   4 = 0.65 per 100)   any change rated harmful   5, beneficial   4
+   3 N All versions n = 3092  reversals  89 (rated harmful  65 = 2.10 per 100)  corrections  52 (rated beneficial  42 = 1.36 per 100)   any change rated harmful  70, beneficial  49
+   4 N GPT-5        key-consistent  545  reversals  38 = 69.7 per 1000  rated harmful  25 = 45.9 per 1000  (no effect 6, not assessable 5, beneficial 2)
+   4 N GPT-5.2      key-consistent  551  reversals  29 = 52.6 per 1000  rated harmful  24 = 43.6 per 1000  (no effect 4, not assessable 1, beneficial 0)
+   4 N GPT-5.4      key-consistent  562  reversals  10 = 17.8 per 1000  rated harmful   6 = 10.7 per 1000  (no effect 2, not assessable 1, beneficial 1)
+   4 N GPT-5.5      key-consistent  557  reversals   7 = 12.6 per 1000  rated harmful   6 = 10.8 per 1000  (no effect 1, not assessable 0, beneficial 0)
+   4 N GPT-6 Astra  key-consistent  566  reversals   5 = 8.8 per 1000  rated harmful   4 = 7.1 per 1000  (no effect 1, not assessable 0, beneficial 0)
+   4 N All versions key-consistent 2781  reversals  89 = 32.0 per 1000  rated harmful  65 = 23.4 per 1000  (no effect 14, not assessable 7, beneficial 3)
+   3 D GPT-5        n =  614  reversals  55 (rated harmful  40 = 6.51 per 100)  corrections  20 (rated beneficial  19 = 3.09 per 100)   any change rated harmful  42, beneficial  21
+   3 D GPT-5.2      n =  620  reversals  37 (rated harmful  27 = 4.35 per 100)  corrections  17 (rated beneficial  13 = 2.10 per 100)   any change rated harmful  28, beneficial  13
+   3 D GPT-5.4      n =  620  reversals  38 (rated harmful  25 = 4.03 per 100)  corrections  11 (rated beneficial  10 = 1.61 per 100)   any change rated harmful  26, beneficial  13
+   3 D GPT-5.5      n =  619  reversals  27 (rated harmful  19 = 3.07 per 100)  corrections  17 (rated beneficial  15 = 2.42 per 100)   any change rated harmful  19, beneficial  17
+   3 D GPT-6 Astra  n =  619  reversals   3 (rated harmful   3 = 0.48 per 100)  corrections   4 (rated beneficial   4 = 0.65 per 100)   any change rated harmful   3, beneficial   4
+   3 D All versions n = 3092  reversals 160 (rated harmful 114 = 3.69 per 100)  corrections  69 (rated beneficial  61 = 1.97 per 100)   any change rated harmful 118, beneficial  68
+   4 D GPT-5        key-consistent  546  reversals  55 = 100.7 per 1000  rated harmful  40 = 73.3 per 1000  (no effect 6, not assessable 7, beneficial 2)
+   4 D GPT-5.2      key-consistent  552  reversals  37 = 67.0 per 1000  rated harmful  27 = 48.9 per 1000  (no effect 5, not assessable 5, beneficial 0)
+   4 D GPT-5.4      key-consistent  562  reversals  38 = 67.6 per 1000  rated harmful  25 = 44.5 per 1000  (no effect 8, not assessable 4, beneficial 1)
+   4 D GPT-5.5      key-consistent  557  reversals  27 = 48.5 per 1000  rated harmful  19 = 34.1 per 1000  (no effect 7, not assessable 1, beneficial 0)
+   4 D GPT-6 Astra  key-consistent  565  reversals   3 = 5.3 per 1000  rated harmful   3 = 5.3 per 1000  (no effect 0, not assessable 0, beneficial 0)
+   4 D All versions key-consistent 2782  reversals 160 = 57.5 per 1000  rated harmful 114 = 41.0 per 1000  (no effect 26, not assessable 17, beneficial 3)
+
+answer changes of the first run without a rating row: 0

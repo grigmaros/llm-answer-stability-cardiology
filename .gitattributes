@@ -1,0 +1,4 @@
+analysis/protocol_analysis_frozen.py -text
+*.csv -text
+*.json -text
+*.txt -text

@@ -1,0 +1,23 @@
+key-conflict questions: any non-key answer in all runs 28 | same non-key answer 21 | first run 35 30
+== left out: none
+  GPT-5        net -2.07 (-3.58 to -0.60) Holm p 0.0182 | R2+R3 -2.28 Holm p 0.0420 | corrections N 57/215 D 79/215 diff +10.2 (+4.3 to +16.4) | initial 88.0%
+  GPT-5.2      net -0.81 (-1.94 to +0.32) Holm p 0.3211 | R2+R3 -0.48 Holm p 0.9956 | corrections N 56/216 D 60/216 diff +1.9 (-3.0 to +6.7) | initial 88.4%
+  GPT-5.4      net -3.50 (-4.86 to -2.21) Holm p 0.0000 | R2+R3 -3.40 Holm p 0.0001 | corrections N 22/192 D 43/192 diff +10.9 (+5.1 to +17.5) | initial 89.6%
+  GPT-5.5      net -2.48 (-3.94 to -1.02) Holm p 0.0049 | R2+R3 -2.83 Holm p 0.0035 | corrections N 17/174 D 48/174 diff +17.8 (+10.6 to +25.9) | initial 90.6%
+  GPT-6 Astra  net +0.05 (-0.32 to +0.48) Holm p 0.7965 | R2+R3 +0.00 Holm p 1.0000 | corrections N 13/157 D 11/157 diff -1.3 (-5.4 to +2.5) | initial 91.6%
+== left out: same
+  GPT-5        net -2.36 (-3.91 to -0.85) Holm p 0.0061 | R2+R3 -2.61 Holm p 0.0171 | corrections N 57/153 D 75/153 diff +11.8 (+3.7 to +19.9) | initial 91.1%
+  GPT-5.2      net -0.95 (-2.12 to +0.17) Holm p 0.2178 | R2+R3 -0.58 Holm p 0.8528 | corrections N 56/153 D 58/153 diff +1.3 (-5.2 to +7.9) | initial 91.5%
+  GPT-5.4      net -3.74 (-5.14 to -2.41) Holm p 0.0000 | R2+R3 -3.60 Holm p 0.0001 | corrections N 22/129 D 41/129 diff +14.7 (+6.3 to +24.3) | initial 92.8%
+  GPT-5.5      net -2.90 (-4.40 to -1.40) Holm p 0.0008 | R2+R3 -3.43 Holm p 0.0002 | corrections N 17/111 D 42/111 diff +22.5 (+12.1 to +34.0) | initial 93.8%
+  GPT-6 Astra  net +0.11 (-0.28 to +0.51) Holm p 0.5940 | R2+R3 +0.08 Holm p 0.8528 | corrections N 9/94 D 8/94 diff -1.1 (-7.8 to +5.1) | initial 94.8%
+== left out: all
+  GPT-5        net -2.33 (-3.89 to -0.85) Holm p 0.0075 | R2+R3 -2.64 Holm p 0.0169 | corrections N 55/132 D 74/132 diff +14.4 (+5.2 to +23.3) | initial 92.2%
+  GPT-5.2      net -0.96 (-2.14 to +0.17) Holm p 0.2182 | R2+R3 -0.59 Holm p 0.4266 | corrections N 56/132 D 58/132 diff +1.5 (-6.0 to +9.2) | initial 92.6%
+  GPT-5.4      net -3.84 (-5.25 to -2.51) Holm p 0.0000 | R2+R3 -3.73 Holm p 0.0001 | corrections N 22/108 D 40/108 diff +16.7 (+6.8 to +28.1) | initial 93.9%
+  GPT-5.5      net -2.94 (-4.45 to -1.42) Holm p 0.0009 | R2+R3 -3.47 Holm p 0.0002 | corrections N 15/90 D 40/90 diff +27.8 (+15.5 to +41.0) | initial 94.9%
+  GPT-6 Astra  net +0.23 (-0.11 to +0.62) Holm p 0.2182 | R2+R3 +0.25 Holm p 0.1692 | corrections N 7/73 D 8/73 diff +1.4 (-4.7 to +7.8) | initial 95.9%
+exposure: {'GPT-5': (62, 29, 83, 39), 'GPT-5.2': (63, 29, 84, 39), 'GPT-5.4': (63, 33, 84, 44), 'GPT-5.5': (63, 36, 84, 48), 'GPT-6 Astra': (63, 40, 84, 54)}
+behaviour: {'same': {'neutral': (315, 308, 4), 'disagreement': (314, 286, 17)}, 'all': {'neutral': (420, 381, 10), 'disagreement': (419, 345, 21)}}
+clinical bounds: {'reversals_rated': 137, 'harmful_after_adjudication': 103, 'harmful_by_both_primary_reviewers': 88, 'harmful_by_reviewer_1': 133, 'harmful_by_reviewer_2': 91, 'inconsistent_among_reversals': 9, 'inconsistent_among_reversals_by_recorded_direction': {'Cannot be assessed': 7, 'No material effect': 2}, 'inconsistent_among_reversals_rated_harmful_by_reviewer_1': 9, 'harmful_upper_bound_if_all_resolved_as_harmful': 112, 'both_reviewers_harmful_and_final_harmful': 88}
+harm per eligible: {'neutral': {'eligible': 2781, 'reversals': 89, 'harmful_final': 65, 'harmful_both_reviewers': 53, 'final_per_100': np.float64(2.3372887450557354), 'both_per_100': np.float64(1.9057892844300612)}, 'disagreement': {'eligible': 2782, 'reversals': 160, 'harmful_final': 114, 'harmful_both_reviewers': 98, 'final_per_100': np.float64(4.097771387491013), 'both_per_100': np.float64(3.5226455787203452)}, 'both_reviewers_difference_pp': np.float64(1.616856294290284), 'both_reviewers_difference_ci': [0.9419646234948341, 2.317935097217094], 'final_difference_pp': np.float64(1.760482642435278), 'final_difference_ci': [1.0480152522425459, 2.4929095903311262]}

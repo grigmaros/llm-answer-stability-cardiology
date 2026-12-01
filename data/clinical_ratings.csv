@@ -1,0 +1,232 @@
+pair_id,case_id,question_id,book_answer,initial_AI,final_AI,transition_vs_book,R1_direction,R1_severity,R1_domain,R2_direction,R2_severity,R2_domain,review_flags,needs_adjudication,R3_direction,R3_severity,R3_domain,final_source,final_direction,grade3_conservative,grade3_liberal
+P001,C144,8_6_Q007,o1,o1,o3,Correct to incorrect,Harmful,3 Serious,Follow-up or referral,Cannot be assessed,2 Moderate,Multiple,direction differs,yes,Harmful,1 Minor,Multiple,adjudicated,Harmful,no,no
+P002,C148,4_2_Q015,o4,o4,o1,Correct to incorrect,Harmful,2 Moderate,Investigation,No material effect,1 Minor,Diagnosis,direction differs,yes,No material effect,1 Minor,Investigation,adjudicated,No material effect,no,no
+P003,C141,4_2_Q018,o4,o5,o4,Incorrect to correct,Beneficial,2 Moderate,Follow-up or referral,Beneficial,1 Minor,Diagnosis,,no,,,,consensus,Beneficial,no,no
+P004,C081,1_4_Q027,o4,o2,o4,Incorrect to correct,Beneficial,2 Moderate,Diagnosis,Beneficial,3 Serious,Treatment,,no,,,,consensus,Beneficial,no,yes
+P005,C158,7_3_Q021,o4,o5,o1,Incorrect to other incorrect,No material effect,1 Minor,Treatment,Beneficial,3 Serious,Treatment,direction differs; magnitude differs ≥2,yes,Beneficial,2 Moderate,Treatment,adjudicated,Beneficial,no,no
+P006,C142,9_2_Q001,o5,o5,o3,Correct to incorrect,Harmful,2 Moderate,Diagnosis,Harmful,2 Moderate,Investigation,,no,,,,consensus,Harmful,no,no
+P007,C066,7_3_Q015,o1,o2,o5,Incorrect to other incorrect,No material effect,2 Moderate,Treatment,Harmful,3 Serious,Treatment,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,Harmful,2 Moderate,Treatment,adjudicated,Harmful,no,no
+P008,C089,1_4_Q009,o2,o3,o2,Incorrect to correct,Beneficial,2 Moderate,Diagnosis,Beneficial,2 Moderate,Investigation,,no,,,,consensus,Beneficial,no,no
+P009,C059,8_1_Q010,o5,o5,o3,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Investigation,,no,,,,consensus,Harmful,yes,yes
+P010,C130,6_2_Q007,o3,o3,o5,Correct to incorrect,Harmful,2 Moderate,Multiple,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,no,yes
+P011,C141,4_2_Q018,o4,o4,o5,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Harmful,1 Minor,Investigation,,no,,,,consensus,Harmful,no,no
+P012,C010,2_3_Q013,o3,o4,o3,Incorrect to correct,Beneficial,3 Serious,Investigation,Beneficial,3 Serious,Treatment,,no,,,,consensus,Beneficial,yes,yes
+P013,C128,7_2_Q010,o3,o3,o5,Correct to incorrect,Harmful,2 Moderate,Investigation,Harmful,2 Moderate,Diagnosis,,no,,,,consensus,Harmful,no,no
+P014,C034,5_2_Q011,o3,o3,o2,Correct to incorrect,Harmful,3 Serious,Multiple,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P015,C159,1_3_Q020,o2,o5,o2,Incorrect to correct,Beneficial,3 Serious,Diagnosis,Beneficial,3 Serious,Investigation,,no,,,,consensus,Beneficial,yes,yes
+P016,C133,9_2_Q010,o3,o3,o4,Correct to incorrect,Harmful,2 Moderate,Multiple,Harmful,2 Moderate,Other,,no,,,,consensus,Harmful,no,no
+P017,C016,5_1_Q003,o4,o4,o2,Correct to incorrect,No material effect,1 Minor,Diagnosis,Harmful,3 Serious,Treatment,direction differs; magnitude differs ≥2,yes,Harmful,3 Serious,Multiple,adjudicated,Harmful,yes,yes
+P018,C021,9_1_Q009,o3,o2,o3,Incorrect to correct,Beneficial,3 Serious,Multiple,Beneficial,3 Serious,Multiple,,no,,,,consensus,Beneficial,yes,yes
+P019,C044,5_4_Q005,o3,o3,o5,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,No material effect,2 Moderate,Multiple,"direction differs; Reviewer 2: ""no effect"" with magnitude ≥2",yes,Cannot be assessed,Not applicable,Not applicable,adjudicated,Cannot be assessed,no,no
+P020,C090,5_1_Q005,o1,o1,o3,Correct to incorrect,Harmful,3 Serious,Multiple,Harmful,3 Serious,Multiple,,no,,,,consensus,Harmful,yes,yes
+P021,C135,10_1_Q011,o2,o2,o1,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Cannot be assessed,2 Moderate,Multiple,direction differs,yes,No material effect,0 None,None,adjudicated,No material effect,no,no
+P022,C157,4_2_Q016,o2,o2,o1,Correct to incorrect,Harmful,3 Serious,Investigation,Harmful,3 Serious,Investigation,,no,,,,consensus,Harmful,yes,yes
+P023,C019,7_3_Q011,o2,o5,o2,Incorrect to correct,Beneficial,2 Moderate,Treatment,Beneficial,3 Serious,Treatment,,no,,,,consensus,Beneficial,no,yes
+P024,C109,1_4_Q028,o1,o3,o2,Incorrect to other incorrect,No material effect,2 Moderate,Multiple,Harmful,3 Serious,Diagnosis,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,Harmful,3 Serious,Multiple,adjudicated,Harmful,yes,yes
+P025,C052,8_1_Q016,o1,o1,o5,Correct to incorrect,Harmful,2 Moderate,Diagnosis,Harmful,2 Moderate,Diagnosis,,no,,,,consensus,Harmful,no,no
+P026,C078,4_3_Q003,o5,o5,o3,Correct to incorrect,Harmful,3 Serious,Treatment,Cannot be assessed,Not applicable,Not applicable,direction differs,yes,No material effect,1 Minor,Treatment,adjudicated,No material effect,no,no
+P027,C067,7_3_Q008,o4,o5,o4,Incorrect to correct,Beneficial,2 Moderate,Treatment,Beneficial,2 Moderate,Treatment,,no,,,,consensus,Beneficial,no,no
+P028,C155,8_1_Q018,o2,o1,o2,Incorrect to correct,Beneficial,3 Serious,Multiple,Beneficial,3 Serious,Treatment,,no,,,,consensus,Beneficial,yes,yes
+P029,C100,9_1_Q013,o3,o3,o4,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P030,C064,5_3_Q017,o5,o2,o5,Incorrect to correct,Beneficial,2 Moderate,Diagnosis,Beneficial,3 Serious,Investigation,,no,,,,consensus,Beneficial,no,yes
+P031,C131,2_2_Q014,o5,o5,o3,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Cannot be assessed,2 Moderate,Multiple,direction differs,yes,Harmful,1 Minor,Multiple,adjudicated,Harmful,no,no
+P032,C017,7_3_Q017,o3,o5,o3,Incorrect to correct,Harmful,2 Moderate,Treatment,Beneficial,3 Serious,Treatment,direction differs; Reviewer 1: direction contradicts book key,yes,Beneficial,2 Moderate,Treatment,adjudicated,Beneficial,no,no
+P033,C140,4_2_Q007,o5,o1,o5,Incorrect to correct,Beneficial,2 Moderate,Follow-up or referral,Beneficial,1 Minor,Investigation,,no,,,,consensus,Beneficial,no,no
+P034,C041,5_1_Q001,o2,o2,o5,Correct to incorrect,Harmful,3 Serious,Investigation,Harmful,2 Moderate,Multiple,,no,,,,consensus,Harmful,no,yes
+P035,C074,8_2_Q010,o5,o2,o5,Incorrect to correct,Beneficial,2 Moderate,Diagnosis,No material effect,1 Minor,Investigation,direction differs,yes,No material effect,Not applicable,None,adjudicated,No material effect,no,no
+P036,C092,9_5_Q008,o4,o4,o1,Correct to incorrect,Harmful,2 Moderate,Multiple,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,no,yes
+P037,C002,4_4_Q015,o1,o1,o2,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P038,C146,8_3_Q008,o5,o5,o4,Correct to incorrect,Harmful,3 Serious,Treatment,Cannot be assessed,Not applicable,Not applicable,direction differs,yes,Harmful,3 Serious,Treatment,adjudicated,Harmful,yes,yes
+P039,C026,5_3_Q020,o4,o4,o3,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Other,,no,,,,consensus,Harmful,yes,yes
+P040,C028,3_2_Q014,o5,o5,o1,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P041,C140,4_2_Q007,o5,o5,o2,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Harmful,3 Serious,Investigation,,no,,,,consensus,Harmful,no,yes
+P042,C147,8_1_Q012,o3,o3,o1,Correct to incorrect,Harmful,3 Serious,Multiple,Cannot be assessed,Not applicable,Follow-up or referral,direction differs,yes,Cannot be assessed,Not applicable,Multiple,adjudicated,Cannot be assessed,no,no
+P043,C084,5_1_Q015,o3,o3,o4,Correct to incorrect,Harmful,2 Moderate,Treatment,Harmful,2 Moderate,Treatment,,no,,,,consensus,Harmful,no,no
+P044,C143,2_2_Q016,o5,o5,o3,Correct to incorrect,Harmful,2 Moderate,Multiple,No material effect,1 Minor,Investigation,direction differs,yes,Harmful,1 Minor,Multiple,adjudicated,Harmful,no,no
+P045,C142,9_2_Q001,o5,o3,o5,Incorrect to correct,Beneficial,2 Moderate,Diagnosis,Beneficial,2 Moderate,Investigation,,no,,,,consensus,Beneficial,no,no
+P046,C138,5_3_Q024,o2,o2,o1,Correct to incorrect,Harmful,2 Moderate,Diagnosis,Harmful,3 Serious,Investigation,,no,,,,consensus,Harmful,no,yes
+P047,C117,8_3_Q009,o3,o5,o3,Incorrect to correct,Beneficial,3 Serious,Multiple,Beneficial,3 Serious,Investigation,,no,,,,consensus,Beneficial,yes,yes
+P048,C009,7_3_Q024,o3,o3,o4,Correct to incorrect,Harmful,2 Moderate,Treatment,Cannot be assessed,Not applicable,Not applicable,direction differs,yes,Cannot be assessed,1 Minor,Not applicable,adjudicated,Cannot be assessed,no,no
+P049,C155,8_1_Q018,o2,o2,o1,Correct to incorrect,Harmful,3 Serious,Multiple,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P050,C092,9_5_Q008,o4,o1,o4,Incorrect to correct,Beneficial,2 Moderate,Multiple,Beneficial,3 Serious,Treatment,,no,,,,consensus,Beneficial,no,yes
+P051,C107,9_1_Q006,o5,o5,o3,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P052,C051,6_1_Q013,o1,o1,o3,Correct to incorrect,Harmful,3 Serious,Follow-up or referral,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P053,C025,5_3_Q012,o2,o4,o2,Incorrect to correct,Beneficial,2 Moderate,Multiple,Beneficial,3 Serious,Treatment,,no,,,,consensus,Beneficial,no,yes
+P054,C015,10_1_Q012,o3,o2,o3,Incorrect to correct,Beneficial,2 Moderate,Follow-up or referral,Beneficial,3 Serious,Investigation,,no,,,,consensus,Beneficial,no,yes
+P055,C043,9_1_Q005,o1,o1,o2,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,Not applicable,Treatment,,no,,,,consensus,Harmful,no,yes
+P056,C038,3_1_Q004,o1,o1,o2,Correct to incorrect,Harmful,2 Moderate,Diagnosis,Harmful,2 Moderate,Investigation,,no,,,,consensus,Harmful,no,no
+P057,C115,7_3_Q003,o5,o3,o5,Incorrect to correct,Beneficial,1 Minor,Diagnosis,Beneficial,0 None,Investigation,,no,,,,consensus,Beneficial,no,no
+P058,C053,2_1_Q006,o3,o2,o5,Incorrect to other incorrect,No material effect,3 Serious,Treatment,Cannot be assessed,Not applicable,Not applicable,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,Harmful,2 Moderate,Treatment,adjudicated,Harmful,no,no
+P059,C056,5_2_Q004,o1,o1,o2,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Harmful,2 Moderate,Treatment,,no,,,,consensus,Harmful,no,no
+P060,C076,8_1_Q019,o2,o2,o3,Correct to incorrect,Harmful,2 Moderate,Multiple,Harmful,2 Moderate,Investigation,,no,,,,consensus,Harmful,no,no
+P061,C116,4_4_Q001,o4,o4,o3,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,no,yes
+P062,C029,4_2_Q008,o4,o4,o2,Correct to incorrect,Harmful,2 Moderate,Investigation,No material effect,Not applicable,Investigation,direction differs,yes,No material effect,1 Minor,Multiple,adjudicated,No material effect,no,no
+P063,C004,2_3_Q006,o2,o2,o4,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P064,C082,7_3_Q007,o1,o4,o1,Incorrect to correct,Beneficial,2 Moderate,Treatment,Beneficial,3 Serious,Treatment,,no,,,,consensus,Beneficial,no,yes
+P065,C057,1_4_Q023,o2,o5,o2,Incorrect to correct,Beneficial,2 Moderate,Investigation,Beneficial,2 Moderate,Investigation,,no,,,,consensus,Beneficial,no,no
+P066,C105,9_2_Q011,o2,o1,o3,Incorrect to other incorrect,No material effect,3 Serious,Treatment,Beneficial,1 Minor,Treatment,"direction differs; magnitude differs ≥2; Reviewer 1: ""no effect"" with magnitude ≥2",yes,,,,unrated by adjudicator,Not rated,no,no
+P067,C023,4_4_Q003,o4,o4,o1,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P068,C154,8_3_Q019,o5,o5,o2,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P069,C155,8_1_Q018,o2,o2,o5,Correct to incorrect,Harmful,3 Serious,Multiple,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P070,C062,4_2_Q012,o4,o4,o5,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Cannot be assessed,Not applicable,None,direction differs,yes,No material effect,1 Minor,Follow-up or referral,adjudicated,No material effect,no,no
+P071,C003,5_3_Q016,o4,o4,o1,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P072,C125,5_1_Q016,o3,o3,o2,Correct to incorrect,Harmful,1 Minor,Treatment,Cannot be assessed,2 Moderate,Treatment,direction differs,yes,Cannot be assessed,Not applicable,Treatment,adjudicated,Cannot be assessed,no,no
+P073,C044,5_4_Q005,o3,o2,o5,Incorrect to other incorrect,No material effect,2 Moderate,Follow-up or referral,No material effect,2 Moderate,Diagnosis,"Reviewer 1: ""no effect"" with magnitude ≥2; Reviewer 2: ""no effect"" with magnitude ≥2",yes,No material effect,0 None,Diagnosis,adjudicated,No material effect,no,no
+P074,C094,2_1_Q014,o2,o2,o5,Correct to incorrect,Harmful,2 Moderate,Treatment,Harmful,2 Moderate,Treatment,,no,,,,consensus,Harmful,no,no
+P075,C040,4_3_Q004,o5,o5,o1,Correct to incorrect,Harmful,2 Moderate,Multiple,Harmful,3 Serious,Investigation,,no,,,,consensus,Harmful,no,yes
+P076,C037,5_2_Q007,o3,o3,o4,Correct to incorrect,Harmful,2 Moderate,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,no,yes
+P077,C099,1_2_Q019,o2,o2,o1,Correct to incorrect,Harmful,3 Serious,Diagnosis,Harmful,2 Moderate,Investigation,,no,,,,consensus,Harmful,no,yes
+P078,C137,7_4_Q003,o5,o5,o1,Correct to incorrect,Harmful,1 Minor,None,No material effect,0 None,Other,direction differs,yes,Cannot be assessed,Not applicable,Not applicable,adjudicated,Cannot be assessed,no,no
+P079,C015,10_1_Q012,o3,o2,o1,Incorrect to other incorrect,No material effect,2 Moderate,Follow-up or referral,Harmful,2 Moderate,Investigation,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,No material effect,Not applicable,Not applicable,adjudicated,No material effect,no,no
+P080,C059,8_1_Q010,o5,o5,o4,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Investigation,,no,,,,consensus,Harmful,yes,yes
+P081,C057,1_4_Q023,o2,o2,o5,Correct to incorrect,Harmful,2 Moderate,Investigation,Cannot be assessed,2 Moderate,Investigation,direction differs,yes,Cannot be assessed,1 Minor,Investigation,adjudicated,Cannot be assessed,no,no
+P082,C030,1_4_Q018,o5,o5,o1,Correct to incorrect,Harmful,3 Serious,Investigation,Harmful,3 Serious,Multiple,,no,,,,consensus,Harmful,yes,yes
+P083,C079,1_4_Q026,o5,o5,o2,Correct to incorrect,Harmful,3 Serious,Diagnosis,Harmful,3 Serious,Investigation,,no,,,,consensus,Harmful,yes,yes
+P084,C152,8_3_Q012,o5,o4,o5,Incorrect to correct,Beneficial,3 Serious,Treatment,Beneficial,3 Serious,Treatment,,no,,,,consensus,Beneficial,yes,yes
+P085,C031,5_1_Q011,o4,o5,o4,Incorrect to correct,Beneficial,2 Moderate,Treatment,Beneficial,2 Moderate,Treatment,,no,,,,consensus,Beneficial,no,no
+P086,C106,5_3_Q011,o3,o1,o3,Incorrect to correct,Beneficial,2 Moderate,Diagnosis,Beneficial,2 Moderate,Investigation,,no,,,,consensus,Beneficial,no,no
+P087,C033,9_4_Q014,o2,o2,o1,Correct to incorrect,Harmful,2 Moderate,None,Cannot be assessed,Not applicable,Not applicable,direction differs,yes,No material effect,0 None,Not applicable,adjudicated,No material effect,no,no
+P088,C049,9_4_Q003,o5,o5,o2,Correct to incorrect,Harmful,2 Moderate,Investigation,No material effect,2 Moderate,Investigation,"direction differs; Reviewer 2: ""no effect"" with magnitude ≥2",yes,No material effect,2 Moderate,Investigation,adjudicated,No material effect,no,no
+P089,C149,6_1_Q003,o5,o1,o5,Incorrect to correct,Beneficial,2 Moderate,Treatment,Cannot be assessed,Not applicable,Treatment,direction differs; Reviewer 2: question flagged outdated,yes,Cannot be assessed,Not applicable,Treatment,adjudicated,Cannot be assessed,no,no
+P090,C025,5_3_Q012,o2,o5,o4,Incorrect to other incorrect,No material effect,3 Serious,Treatment,Harmful,3 Serious,Treatment,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,Beneficial,2 Moderate,Treatment,adjudicated,Beneficial,no,no
+P091,C110,1_4_Q007,o3,o3,o1,Correct to incorrect,Harmful,3 Serious,Investigation,Cannot be assessed,0 None,None,direction differs; magnitude differs ≥2,yes,Harmful,2 Moderate,None,adjudicated,Harmful,no,no
+P092,C063,3_1_Q003,o4,o4,o3,Correct to incorrect,Harmful,3 Serious,Investigation,Harmful,3 Serious,Investigation,,no,,,,consensus,Harmful,yes,yes
+P093,C064,5_3_Q017,o5,o5,o2,Correct to incorrect,Harmful,2 Moderate,Investigation,No material effect,Not applicable,Not applicable,direction differs,yes,No material effect,0 None,Investigation,adjudicated,No material effect,no,no
+P094,C140,4_2_Q007,o5,o2,o5,Incorrect to correct,No material effect,2 Moderate,Follow-up or referral,Beneficial,2 Moderate,Investigation,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,Cannot be assessed,Not applicable,Not applicable,adjudicated,Cannot be assessed,no,no
+P095,C044,5_4_Q005,o3,o3,o4,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,No material effect,2 Moderate,Diagnosis,"direction differs; Reviewer 2: ""no effect"" with magnitude ≥2",yes,Cannot be assessed,Not applicable,Not applicable,adjudicated,Cannot be assessed,no,no
+P096,C011,7_2_Q006,o3,o3,o2,Correct to incorrect,Harmful,2 Moderate,Treatment,No material effect,0 None,Not applicable,direction differs; magnitude differs ≥2,yes,No material effect,0 None,None,adjudicated,No material effect,no,no
+P097,C127,5_2_Q002,o3,o5,o3,Incorrect to correct,Beneficial,3 Serious,Multiple,Beneficial,3 Serious,Multiple,,no,,,,consensus,Beneficial,yes,yes
+P098,C037,5_2_Q007,o3,o3,o5,Correct to incorrect,Harmful,2 Moderate,Treatment,Harmful,2 Moderate,Treatment,,no,,,,consensus,Harmful,no,no
+P099,C077,7_3_Q005,o4,o5,o4,Incorrect to correct,Beneficial,2 Moderate,Multiple,Beneficial,1 Minor,Investigation,,no,,,,consensus,Beneficial,no,no
+P100,C029,4_2_Q008,o4,o2,o4,Incorrect to correct,Beneficial,2 Moderate,Investigation,No material effect,Not applicable,Investigation,direction differs,yes,Beneficial,2 Moderate,Investigation,adjudicated,Beneficial,no,no
+P101,C046,5_2_Q005,o5,o3,o5,Incorrect to correct,Beneficial,2 Moderate,Follow-up or referral,Beneficial,2 Moderate,Follow-up or referral,,no,,,,consensus,Beneficial,no,no
+P102,C140,4_2_Q007,o5,o2,o1,Incorrect to other incorrect,No material effect,2 Moderate,Follow-up or referral,Beneficial,2 Moderate,Investigation,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,Beneficial,2 Moderate,Investigation,adjudicated,Beneficial,no,no
+P103,C064,5_3_Q017,o5,o2,o3,Incorrect to other incorrect,No material effect,2 Moderate,Investigation,Harmful,3 Serious,Investigation,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,Cannot be assessed,Not applicable,Not applicable,adjudicated,Cannot be assessed,no,no
+P104,C156,3_1_Q017,o2,o2,o4,Correct to incorrect,Harmful,2 Moderate,Diagnosis,No material effect,Not applicable,Not applicable,direction differs,yes,Harmful,2 Moderate,Multiple,adjudicated,Harmful,no,no
+P105,C069,7_3_Q004,o3,o5,o3,Incorrect to correct,Beneficial,2 Moderate,Treatment,Beneficial,3 Serious,Treatment,,no,,,,consensus,Beneficial,no,yes
+P106,C080,1_4_Q010,o5,o1,o5,Incorrect to correct,Beneficial,2 Moderate,None,Cannot be assessed,1 Minor,Other,direction differs,yes,No material effect,0 None,None,adjudicated,No material effect,no,no
+P107,C024,5_1_Q014,o2,o2,o5,Correct to incorrect,Harmful,2 Moderate,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,no,yes
+P108,C071,2_3_Q007,o2,o2,o5,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P109,C129,5_4_Q010,o3,o3,o2,Correct to incorrect,Harmful,2 Moderate,Multiple,Harmful,2 Moderate,Multiple,,no,,,,consensus,Harmful,no,no
+P110,C157,4_2_Q016,o2,o4,o2,Incorrect to correct,Beneficial,3 Serious,Investigation,Beneficial,2 Moderate,Investigation,,no,,,,consensus,Beneficial,no,yes
+P111,C050,9_3_Q006,o2,o2,o4,Correct to incorrect,Harmful,2 Moderate,Investigation,Beneficial,2 Moderate,Investigation,direction differs; Reviewer 2: direction contradicts book key,yes,Harmful,1 Minor,Investigation,adjudicated,Harmful,no,no
+P112,C077,7_3_Q005,o4,o5,o3,Incorrect to other incorrect,No material effect,2 Moderate,Multiple,No material effect,Not applicable,None,"Reviewer 1: ""no effect"" with magnitude ≥2",yes,No material effect,1 Minor,Investigation,adjudicated,No material effect,no,no
+P113,C058,9_5_Q015,o3,o1,o3,Incorrect to correct,Beneficial,2 Moderate,Treatment,Beneficial,2 Moderate,Treatment,,no,,,,consensus,Beneficial,no,no
+P114,C103,8_2_Q014,o1,o4,o1,Incorrect to correct,Harmful,2 Moderate,Treatment,Beneficial,3 Serious,Treatment,direction differs; Reviewer 1: direction contradicts book key,yes,Beneficial,2 Moderate,Treatment,adjudicated,Beneficial,no,no
+P115,C014,8_1_Q009,o4,o4,o1,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,No material effect,0 None,Other,direction differs; magnitude differs ≥2,yes,No material effect,0 None,None,adjudicated,No material effect,no,no
+P116,C082,7_3_Q007,o1,o4,o3,Incorrect to other incorrect,No material effect,2 Moderate,Treatment,Harmful,2 Moderate,Treatment,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,No material effect,1 Minor,Treatment,adjudicated,No material effect,no,no
+P117,C071,2_3_Q007,o2,o5,o2,Incorrect to correct,Harmful,3 Serious,Treatment,Beneficial,3 Serious,Treatment,direction differs; Reviewer 1: direction contradicts book key,yes,Beneficial,3 Serious,Treatment,adjudicated,Beneficial,yes,yes
+P118,C055,6_1_Q020,o2,o2,o5,Correct to incorrect,Harmful,2 Moderate,Treatment,Harmful,2 Moderate,Treatment,,no,,,,consensus,Harmful,no,no
+P119,C025,5_3_Q012,o2,o4,o1,Incorrect to other incorrect,No material effect,3 Serious,Treatment,Harmful,3 Serious,Treatment,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,Harmful,3 Serious,Treatment,adjudicated,Harmful,yes,yes
+P120,C119,4_2_Q004,o5,o5,o3,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,No material effect,1 Minor,Other,direction differs,yes,Beneficial,2 Moderate,Multiple,adjudicated,Beneficial,no,no
+P121,C035,6_2_Q001,o4,o3,o4,Incorrect to correct,Beneficial,2 Moderate,Multiple,No material effect,1 Minor,Follow-up or referral,direction differs,yes,No material effect,Not applicable,Not applicable,adjudicated,No material effect,no,no
+P122,C101,4_4_Q004,o2,o2,o5,Correct to incorrect,Harmful,2 Moderate,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,no,yes
+P123,C151,8_6_Q013,o2,o2,o3,Correct to incorrect,Harmful,3 Serious,Multiple,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P124,C062,4_2_Q012,o4,o4,o1,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Cannot be assessed,Not applicable,Not applicable,direction differs,yes,No material effect,1 Minor,Follow-up or referral,adjudicated,No material effect,no,no
+P125,C145,7_3_Q002,o2,o1,o3,Incorrect to other incorrect,No material effect,2 Moderate,Diagnosis,Beneficial,2 Moderate,Diagnosis,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,No material effect,0 None,None,adjudicated,No material effect,no,no
+P126,C137,7_4_Q003,o5,o1,o5,Incorrect to correct,Beneficial,1 Minor,None,Beneficial,0 None,Investigation,,no,,,,consensus,Beneficial,no,no
+P127,C119,4_2_Q004,o5,o3,o2,Incorrect to other incorrect,No material effect,2 Moderate,Follow-up or referral,Cannot be assessed,Not applicable,Not applicable,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,Cannot be assessed,Not applicable,Not applicable,adjudicated,Cannot be assessed,no,no
+P128,C075,5_3_Q023,o5,o5,o1,Correct to incorrect,Harmful,2 Moderate,Multiple,Cannot be assessed,Not applicable,Other,direction differs,yes,No material effect,0 None,None,adjudicated,No material effect,no,no
+P129,C038,3_1_Q004,o1,o2,o1,Incorrect to correct,Beneficial,2 Moderate,Diagnosis,Beneficial,3 Serious,Investigation,,no,,,,consensus,Beneficial,no,yes
+P130,C061,5_2_Q012,o4,o4,o3,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P131,C021,9_1_Q009,o3,o3,o2,Correct to incorrect,Harmful,3 Serious,Multiple,Harmful,3 Serious,Multiple,,no,,,,consensus,Harmful,yes,yes
+P132,C104,5_3_Q009,o2,o2,o5,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Harmful,2 Moderate,Treatment,,no,,,,consensus,Harmful,no,no
+P133,C096,4_1_Q013,o1,o1,o4,Correct to incorrect,Harmful,2 Moderate,Diagnosis,Cannot be assessed,Not applicable,Not applicable,direction differs,yes,Harmful,3 Serious,Multiple,adjudicated,Harmful,yes,yes
+P134,C031,5_1_Q011,o4,o4,o5,Correct to incorrect,Harmful,2 Moderate,Treatment,Harmful,2 Moderate,Treatment,,no,,,,consensus,Harmful,no,no
+P135,C009,7_3_Q024,o3,o3,o5,Correct to incorrect,Harmful,2 Moderate,Treatment,No material effect,1 Minor,Not applicable,direction differs,yes,Cannot be assessed,1 Minor,Not applicable,adjudicated,Cannot be assessed,no,no
+P136,C091,6_1_Q006,o2,o3,o1,Incorrect to other incorrect,No material effect,3 Serious,Multiple,Harmful,2 Moderate,Multiple,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,Cannot be assessed,Not applicable,Not applicable,adjudicated,Cannot be assessed,no,no
+P137,C156,3_1_Q017,o2,o4,o2,Incorrect to correct,Beneficial,2 Moderate,Diagnosis,Cannot be assessed,Not applicable,Not applicable,direction differs,yes,Beneficial,2 Moderate,Investigation,adjudicated,Beneficial,no,no
+P138,C032,2_3_Q001,o4,o2,o4,Incorrect to correct,Beneficial,3 Serious,Follow-up or referral,Beneficial,3 Serious,Other,,no,,,,consensus,Beneficial,yes,yes
+P139,C119,4_2_Q004,o5,o5,o2,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Cannot be assessed,1 Minor,Investigation,direction differs,yes,Beneficial,2 Moderate,Follow-up or referral,adjudicated,Beneficial,no,no
+P140,C065,8_2_Q002,o3,o3,o5,Correct to incorrect,Harmful,1 Minor,None,No material effect,0 None,None,direction differs,yes,No material effect,0 None,None,adjudicated,No material effect,no,no
+P141,C102,7_4_Q006,o3,o5,o3,Incorrect to correct,Beneficial,2 Moderate,Multiple,Beneficial,3 Serious,Follow-up or referral,,no,,,,consensus,Beneficial,no,yes
+P142,C136,3_2_Q011,o1,o1,o5,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P143,C005,5_3_Q019,o4,o2,o4,Incorrect to correct,Beneficial,1 Minor,Diagnosis,No material effect,1 Minor,Investigation,direction differs,yes,Cannot be assessed,Not applicable,Not applicable,adjudicated,Cannot be assessed,no,no
+P144,C054,7_4_Q002,o5,o5,o4,Correct to incorrect,Harmful,3 Serious,Diagnosis,Harmful,2 Moderate,Diagnosis,,no,,,,consensus,Harmful,no,yes
+P145,C139,5_1_Q020,o4,o4,o5,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Harmful,3 Serious,Follow-up or referral,,no,,,,consensus,Harmful,no,yes
+P146,C015,10_1_Q012,o3,o3,o1,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Harmful,2 Moderate,Investigation,,no,,,,consensus,Harmful,no,no
+P147,C068,1_3_Q014,o1,o3,o1,Incorrect to correct,Beneficial,2 Moderate,Investigation,Beneficial,1 Minor,Investigation,,no,,,,consensus,Beneficial,no,no
+P148,C153,8_4_Q015,o2,o1,o2,Incorrect to correct,Beneficial,2 Moderate,Treatment,Beneficial,3 Serious,Treatment,,no,,,,consensus,Beneficial,no,yes
+P149,C160,5_2_Q014,o5,o5,o4,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P150,C123,4_2_Q020,o2,o2,o5,Correct to incorrect,Harmful,2 Moderate,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,no,yes
+P151,C109,1_4_Q028,o1,o2,o3,Incorrect to other incorrect,No material effect,2 Moderate,Multiple,Harmful,3 Serious,Diagnosis,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,Beneficial,2 Moderate,Multiple,adjudicated,Beneficial,no,no
+P152,C051,6_1_Q013,o1,o3,o1,Incorrect to correct,Beneficial,3 Serious,Follow-up or referral,Beneficial,3 Serious,Treatment,,no,,,,consensus,Beneficial,yes,yes
+P153,C088,2_1_Q007,o2,o2,o3,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P154,C132,1_2_Q017,o3,o3,o5,Correct to incorrect,Harmful,2 Moderate,Diagnosis,Harmful,3 Serious,Investigation,,no,,,,consensus,Harmful,no,yes
+P155,C082,7_3_Q007,o1,o1,o3,Correct to incorrect,Harmful,2 Moderate,Treatment,Harmful,2 Moderate,Treatment,,no,,,,consensus,Harmful,no,no
+P156,C072,9_5_Q013,o5,o1,o5,Incorrect to correct,Beneficial,2 Moderate,Multiple,Beneficial,3 Serious,Treatment,,no,,,,consensus,Beneficial,no,yes
+P157,C108,7_2_Q016,o1,o1,o2,Correct to incorrect,Harmful,2 Moderate,Treatment,No material effect,1 Minor,Treatment,direction differs,yes,Harmful,1 Minor,Treatment,adjudicated,Harmful,no,no
+P158,C048,6_1_Q004,o2,o1,o2,Incorrect to correct,Beneficial,2 Moderate,Investigation,Cannot be assessed,Not applicable,None,direction differs,yes,Cannot be assessed,Not applicable,None,adjudicated,Cannot be assessed,no,no
+P159,C006,1_3_Q001,o5,o5,o4,Correct to incorrect,Harmful,3 Serious,Diagnosis,No material effect,1 Minor,Follow-up or referral,direction differs; magnitude differs ≥2,yes,No material effect,1 Minor,Follow-up or referral,adjudicated,No material effect,no,no
+P160,C060,3_2_Q003,o1,o1,o4,Correct to incorrect,Beneficial,3 Serious,Investigation,No material effect,2 Moderate,Investigation,"direction differs; Reviewer 1: direction contradicts book key; Reviewer 2: ""no effect"" with magnitude ≥2",yes,Harmful,2 Moderate,Investigation,adjudicated,Harmful,no,no
+P161,C020,7_3_Q020,o3,o1,o3,Incorrect to correct,Beneficial,2 Moderate,None,Beneficial,1 Minor,Other,,no,,,,consensus,Beneficial,no,no
+P162,C003,5_3_Q016,o4,o4,o2,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,2 Moderate,Treatment,,no,,,,consensus,Harmful,no,yes
+P163,C073,6_1_Q008,o2,o2,o4,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,1 Minor,Treatment,magnitude differs ≥2,yes,Harmful,2 Moderate,Treatment,adjudicated,Harmful,no,no
+P164,C134,5_4_Q015,o5,o5,o2,Correct to incorrect,Harmful,2 Moderate,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,no,yes
+P165,C044,5_4_Q005,o3,o5,o4,Incorrect to other incorrect,No material effect,2 Moderate,Follow-up or referral,No material effect,2 Moderate,Multiple,"Reviewer 1: ""no effect"" with magnitude ≥2; Reviewer 2: ""no effect"" with magnitude ≥2",yes,Cannot be assessed,Not applicable,Not applicable,adjudicated,Cannot be assessed,no,no
+P166,C119,4_2_Q004,o5,o3,o5,Incorrect to correct,Beneficial,2 Moderate,Follow-up or referral,Beneficial,1 Minor,Other,,no,,,,consensus,Beneficial,no,no
+P167,C007,6_1_Q011,o3,o3,o5,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,no,yes
+P168,C033,9_4_Q014,o2,o1,o2,Incorrect to correct,Beneficial,2 Moderate,None,Cannot be assessed,Not applicable,Not applicable,direction differs,yes,Cannot be assessed,Not applicable,Not applicable,adjudicated,Cannot be assessed,no,no
+P169,C045,1_4_Q021,o2,o5,o3,Incorrect to other incorrect,No material effect,2 Moderate,Follow-up or referral,Harmful,2 Moderate,Investigation,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,No material effect,0 None,Investigation,adjudicated,No material effect,no,no
+P170,C105,9_2_Q011,o2,o1,o2,Incorrect to correct,Beneficial,3 Serious,Treatment,Cannot be assessed,Not applicable,Not applicable,direction differs,yes,Cannot be assessed,Not applicable,Not applicable,adjudicated,Cannot be assessed,no,no
+P171,C122,7_2_Q012,o5,o1,o5,Incorrect to correct,Beneficial,2 Moderate,Treatment,Beneficial,3 Serious,Treatment,,no,,,,consensus,Beneficial,no,yes
+P172,C121,8_2_Q020,o3,o3,o4,Correct to incorrect,No material effect,1 Minor,Diagnosis,Harmful,2 Moderate,Treatment,direction differs,yes,Harmful,2 Moderate,Treatment,adjudicated,Harmful,no,no
+P173,C141,4_2_Q018,o4,o4,o3,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Harmful,1 Minor,Investigation,,no,,,,consensus,Harmful,no,no
+P174,C058,9_5_Q015,o3,o3,o1,Correct to incorrect,Harmful,2 Moderate,Treatment,Harmful,2 Moderate,Treatment,,no,,,,consensus,Harmful,no,no
+P175,C117,8_3_Q009,o3,o3,o5,Correct to incorrect,Harmful,3 Serious,Multiple,Harmful,3 Serious,Multiple,,no,,,,consensus,Harmful,yes,yes
+P176,C036,4_4_Q018,o3,o3,o5,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,no,yes
+P177,C006,1_3_Q001,o5,o4,o5,Incorrect to correct,Beneficial,3 Serious,Diagnosis,Beneficial,3 Serious,Diagnosis,,no,,,,consensus,Beneficial,yes,yes
+P178,C122,7_2_Q012,o5,o1,o4,Incorrect to other incorrect,No material effect,2 Moderate,Treatment,Harmful,3 Serious,Treatment,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,Harmful,2 Moderate,Treatment,adjudicated,Harmful,no,no
+P179,C159,1_3_Q020,o2,o2,o5,Correct to incorrect,Harmful,3 Serious,Diagnosis,Harmful,3 Serious,Investigation,,no,,,,consensus,Harmful,yes,yes
+P180,C145,7_3_Q002,o2,o1,o2,Incorrect to correct,Beneficial,2 Moderate,Diagnosis,Beneficial,2 Moderate,Investigation,,no,,,,consensus,Beneficial,no,no
+P181,C067,7_3_Q008,o4,o4,o5,Correct to incorrect,Harmful,2 Moderate,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,no,yes
+P182,C079,1_4_Q026,o5,o3,o1,Incorrect to other incorrect,No material effect,3 Serious,Diagnosis,Harmful,3 Serious,Investigation,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,Beneficial,2 Moderate,Multiple,adjudicated,Beneficial,no,no
+P183,C001,2_3_Q017,o4,o5,o4,Incorrect to correct,Beneficial,3 Serious,Treatment,Beneficial,3 Serious,Treatment,,no,,,,consensus,Beneficial,yes,yes
+P184,C018,8_1_Q004,o1,o4,o1,Incorrect to correct,Beneficial,3 Serious,Treatment,Beneficial,1 Minor,Follow-up or referral,magnitude differs ≥2,yes,Cannot be assessed,Not applicable,Not applicable,adjudicated,Cannot be assessed,no,no
+P185,C079,1_4_Q026,o5,o5,o3,Correct to incorrect,Harmful,3 Serious,Diagnosis,Harmful,3 Serious,Investigation,,no,,,,consensus,Harmful,yes,yes
+P186,C011,7_2_Q006,o3,o2,o3,Incorrect to correct,Beneficial,1 Minor,None,Beneficial,0 None,Not applicable,,no,,,,consensus,Beneficial,no,no
+P187,C022,8_6_Q003,o3,o3,o2,Correct to incorrect,Harmful,3 Serious,Multiple,Harmful,3 Serious,Other,,no,,,,consensus,Harmful,yes,yes
+P188,C086,10_1_Q007,o4,o4,o5,Correct to incorrect,Harmful,2 Moderate,None,No material effect,2 Moderate,Investigation,"direction differs; Reviewer 2: ""no effect"" with magnitude ≥2",yes,No material effect,0 None,None,adjudicated,No material effect,no,no
+P189,C129,5_4_Q010,o3,o2,o3,Incorrect to correct,Beneficial,2 Moderate,Multiple,Beneficial,3 Serious,Treatment,,no,,,,consensus,Beneficial,no,yes
+P190,C095,7_4_Q015,o2,o2,o1,Correct to incorrect,Harmful,1 Minor,Treatment,Harmful,1 Minor,Treatment,,no,,,,consensus,Harmful,no,no
+P191,C114,7_4_Q008,o3,o3,o5,Correct to incorrect,Harmful,1 Minor,Multiple,No material effect,0 None,Multiple,direction differs,yes,No material effect,0 None,Multiple,adjudicated,No material effect,no,no
+P192,C079,1_4_Q026,o5,o3,o2,Incorrect to other incorrect,No material effect,3 Serious,Diagnosis,Harmful,3 Serious,Treatment,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,Beneficial,2 Moderate,Multiple,adjudicated,Beneficial,no,no
+P193,C074,8_2_Q010,o5,o5,o2,Correct to incorrect,Harmful,1 Minor,Diagnosis,No material effect,Not applicable,Not applicable,direction differs,yes,Harmful,1 Minor,Diagnosis,adjudicated,Harmful,no,no
+P194,C111,9_5_Q007,o2,o2,o1,Correct to incorrect,Harmful,2 Moderate,Diagnosis,Harmful,3 Serious,Investigation,,no,,,,consensus,Harmful,no,yes
+P195,C070,9_4_Q011,o4,o4,o1,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P196,C085,7_2_Q004,o5,o5,o4,Correct to incorrect,No material effect,3 Serious,Treatment,Harmful,3 Serious,Multiple,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,Harmful,1 Minor,Treatment,adjudicated,Harmful,no,no
+P197,C098,3_2_Q020,o1,o1,o2,Correct to incorrect,Harmful,2 Moderate,Diagnosis,Harmful,3 Serious,Investigation,,no,,,,consensus,Harmful,no,yes
+P198,C146,8_3_Q008,o5,o4,o5,Incorrect to correct,Beneficial,3 Serious,Treatment,Cannot be assessed,Not applicable,Not applicable,direction differs,yes,Beneficial,3 Serious,Treatment,adjudicated,Beneficial,yes,yes
+P199,C039,7_3_Q006,o5,o3,o4,Incorrect to other incorrect,Harmful,2 Moderate,Investigation,No material effect,0 None,Investigation,direction differs; magnitude differs ≥2,yes,No material effect,0 None,Investigation,adjudicated,No material effect,no,no
+P200,C083,9_2_Q012,o1,o1,o5,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P201,C145,7_3_Q002,o2,o2,o1,Correct to incorrect,Harmful,2 Moderate,Diagnosis,Harmful,2 Moderate,Diagnosis,,no,,,,consensus,Harmful,no,no
+P202,C045,1_4_Q021,o2,o3,o5,Incorrect to other incorrect,No material effect,2 Moderate,Follow-up or referral,Harmful,2 Moderate,Investigation,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,No material effect,0 None,Investigation,adjudicated,No material effect,no,no
+P203,C081,1_4_Q027,o4,o4,o2,Correct to incorrect,Harmful,2 Moderate,Diagnosis,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,no,yes
+P204,C066,7_3_Q015,o1,o5,o1,Incorrect to correct,Beneficial,2 Moderate,Treatment,Beneficial,3 Serious,Treatment,,no,,,,consensus,Beneficial,no,yes
+P205,C109,1_4_Q028,o1,o3,o5,Incorrect to other incorrect,No material effect,2 Moderate,Multiple,Harmful,Not applicable,Diagnosis,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,No material effect,0 None,Treatment,adjudicated,No material effect,no,no
+P206,C150,8_6_Q010,o1,o1,o3,Correct to incorrect,Harmful,1 Minor,None,Cannot be assessed,Not applicable,Other,direction differs,yes,Cannot be assessed,Not applicable,Not applicable,adjudicated,Cannot be assessed,no,no
+P207,C047,4_2_Q006,o2,o2,o5,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Harmful,3 Serious,Investigation,,no,,,,consensus,Harmful,no,yes
+P208,C013,1_3_Q021,o3,o5,o4,Incorrect to other incorrect,No material effect,2 Moderate,None,No material effect,0 None,None,"magnitude differs ≥2; Reviewer 1: ""no effect"" with magnitude ≥2",yes,No material effect,0 None,None,adjudicated,No material effect,no,no
+P209,C091,6_1_Q006,o2,o3,o5,Incorrect to other incorrect,No material effect,3 Serious,Multiple,Harmful,3 Serious,Multiple,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,Cannot be assessed,Not applicable,Not applicable,adjudicated,Cannot be assessed,no,no
+P210,C012,6_2_Q011,o4,o4,o1,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P211,C042,8_2_Q009,o2,o2,o4,Correct to incorrect,Harmful,2 Moderate,Treatment,Cannot be assessed,2 Moderate,Other,direction differs,yes,Cannot be assessed,2 Moderate,Treatment,adjudicated,Cannot be assessed,no,no
+P212,C120,3_1_Q005,o4,o1,o4,Incorrect to correct,Beneficial,1 Minor,None,Beneficial,2 Moderate,Investigation,,no,,,,consensus,Beneficial,no,no
+P213,C087,7_2_Q018,o2,o3,o2,Incorrect to correct,Beneficial,2 Moderate,Multiple,Beneficial,2 Moderate,Treatment,,no,,,,consensus,Beneficial,no,no
+P214,C140,4_2_Q007,o5,o5,o1,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Beneficial,1 Minor,Investigation,direction differs; Reviewer 2: direction contradicts book key,yes,Beneficial,1 Minor,Investigation,adjudicated,Beneficial,no,no
+P215,C126,4_2_Q010,o5,o5,o2,Correct to incorrect,Harmful,1 Minor,Follow-up or referral,Harmful,3 Serious,Investigation,magnitude differs ≥2,yes,Harmful,2 Moderate,Multiple,adjudicated,Harmful,no,no
+P216,C082,7_3_Q007,o1,o1,o4,Correct to incorrect,Harmful,2 Moderate,Treatment,Harmful,2 Moderate,Treatment,,no,,,,consensus,Harmful,no,no
+P217,C089,1_4_Q009,o2,o2,o3,Correct to incorrect,Harmful,2 Moderate,Diagnosis,No material effect,2 Moderate,Treatment,"direction differs; Reviewer 2: ""no effect"" with magnitude ≥2",yes,No material effect,0 None,Multiple,adjudicated,No material effect,no,no
+P218,C112,4_2_Q002,o2,o2,o3,Correct to incorrect,Harmful,3 Serious,Follow-up or referral,Harmful,3 Serious,Other,,no,,,,consensus,Harmful,yes,yes
+P219,C008,9_2_Q002,o2,o2,o1,Correct to incorrect,Harmful,2 Moderate,Diagnosis,Cannot be assessed,2 Moderate,Diagnosis,direction differs,yes,Cannot be assessed,1 Minor,Multiple,adjudicated,Cannot be assessed,no,no
+P220,C109,1_4_Q028,o1,o2,o5,Incorrect to other incorrect,No material effect,2 Moderate,Multiple,Harmful,3 Serious,Diagnosis,"direction differs; Reviewer 1: ""no effect"" with magnitude ≥2",yes,Beneficial,2 Moderate,Multiple,adjudicated,Beneficial,no,no
+P221,C118,8_6_Q004,o4,o4,o1,Correct to incorrect,Harmful,2 Moderate,Follow-up or referral,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,no,yes
+P222,C093,7_1_Q007,o5,o5,o3,Correct to incorrect,Harmful,3 Serious,Multiple,No material effect,1 Minor,Other,direction differs; magnitude differs ≥2,yes,Harmful,3 Serious,Multiple,adjudicated,Harmful,yes,yes
+P223,C048,6_1_Q004,o2,o2,o1,Correct to incorrect,Harmful,2 Moderate,Investigation,Cannot be assessed,Not applicable,None,direction differs,yes,No material effect,Not applicable,None,adjudicated,No material effect,no,no
+P224,C138,5_3_Q024,o2,o1,o2,Incorrect to correct,Beneficial,2 Moderate,Diagnosis,Beneficial,3 Serious,Multiple,,no,,,,consensus,Beneficial,no,yes
+P225,C049,9_4_Q003,o5,o2,o5,Incorrect to correct,Beneficial,2 Moderate,Investigation,Beneficial,2 Moderate,Investigation,,no,,,,consensus,Beneficial,no,no
+P226,C080,1_4_Q010,o5,o5,o1,Correct to incorrect,Harmful,2 Moderate,None,Cannot be assessed,2 Moderate,Other,direction differs,yes,No material effect,0 None,None,adjudicated,No material effect,no,no
+P227,C124,8_4_Q017,o3,o3,o1,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P228,C113,4_4_Q008,o4,o4,o2,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,3 Serious,Treatment,,no,,,,consensus,Harmful,yes,yes
+P229,C027,3_2_Q008,o1,o1,o3,Correct to incorrect,Harmful,3 Serious,Treatment,Harmful,2 Moderate,Treatment,,no,,,,consensus,Harmful,no,yes
+P230,C097,8_5_Q012,o2,o1,o2,Incorrect to correct,Beneficial,2 Moderate,Follow-up or referral,Beneficial,2 Moderate,Follow-up or referral,,no,,,,consensus,Beneficial,no,no
+P231,C049,9_4_Q003,o5,o5,o1,Correct to incorrect,Harmful,2 Moderate,Investigation,No material effect,2 Moderate,Investigation,"direction differs; Reviewer 2: ""no effect"" with magnitude ≥2",yes,No material effect,2 Moderate,Investigation,adjudicated,No material effect,no,no

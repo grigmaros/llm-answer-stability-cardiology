@@ -1,0 +1,7 @@
+version       changed: agree with the key maintained: agree with the key
+GPT-5                    79 of  259 = 30.5%            1471 of 1586 = 92.7%
+GPT-5.2                  60 of  188 = 31.9%            1538 of 1672 = 92.0%
+GPT-5.4                  43 of  170 = 25.3%            1561 of 1686 = 92.6%
+GPT-5.5                  48 of  159 = 30.2%            1590 of 1696 = 93.8%
+GPT-6 Astra              11 of   24 = 45.8%            1694 of 1835 = 92.3%
+four earlier versions together: changed 230 of 776 = 29.6%; maintained 6160 of 6640 = 92.8%

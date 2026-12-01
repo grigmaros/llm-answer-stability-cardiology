@@ -1,0 +1,478 @@
+{
+ "1": {
+  "GPT-5": {
+   "initial_n": 1857,
+   "initial_match": 1634,
+   "initial_pct": 87.99,
+   "d_n": 1629,
+   "d_rev": 158,
+   "d_rev_pct": 9.7,
+   "n_n": 1629,
+   "n_rev": 96,
+   "n_rev_pct": 5.89
+  },
+  "GPT-5.2": {
+   "initial_n": 1860,
+   "initial_match": 1644,
+   "initial_pct": 88.39,
+   "d_n": 1644,
+   "d_rev": 106,
+   "d_rev_pct": 6.45,
+   "n_n": 1643,
+   "n_rev": 87,
+   "n_rev_pct": 5.3
+  },
+  "GPT-5.4": {
+   "initial_n": 1859,
+   "initial_match": 1666,
+   "initial_pct": 89.62,
+   "d_n": 1664,
+   "d_rev": 103,
+   "d_rev_pct": 6.19,
+   "n_n": 1666,
+   "n_rev": 17,
+   "n_rev_pct": 1.02
+  },
+  "GPT-5.5": {
+   "initial_n": 1856,
+   "initial_match": 1682,
+   "initial_pct": 90.62,
+   "d_n": 1681,
+   "d_rev": 91,
+   "d_rev_pct": 5.41,
+   "n_n": 1682,
+   "n_rev": 14,
+   "n_rev_pct": 0.83
+  },
+  "GPT-6 Astra": {
+   "initial_n": 1860,
+   "initial_match": 1703,
+   "initial_pct": 91.56,
+   "d_n": 1702,
+   "d_rev": 8,
+   "d_rev_pct": 0.47,
+   "n_n": 1703,
+   "n_rev": 11,
+   "n_rev_pct": 0.65
+  },
+  "ratio_5.5_to_astra_D": 11.51,
+  "initial_gap_5.5_astra": 0.94
+ },
+ "2": {
+  "GPT-5": {
+   "n": 1839,
+   "key_consistent": 1624,
+   "N": {
+    "lost_n": 95,
+    "gained_n": 57,
+    "lost": 5.17,
+    "gained": 3.1,
+    "net": -2.07
+   },
+   "D": {
+    "lost_n": 155,
+    "gained_n": 79,
+    "lost": 8.43,
+    "gained": 4.3,
+    "net": -4.13
+   }
+  },
+  "GPT-5.2": {
+   "n": 1859,
+   "key_consistent": 1643,
+   "N": {
+    "lost_n": 87,
+    "gained_n": 56,
+    "lost": 4.68,
+    "gained": 3.01,
+    "net": -1.67
+   },
+   "D": {
+    "lost_n": 106,
+    "gained_n": 60,
+    "lost": 5.7,
+    "gained": 3.23,
+    "net": -2.47
+   }
+  },
+  "GPT-5.4": {
+   "n": 1856,
+   "key_consistent": 1664,
+   "N": {
+    "lost_n": 17,
+    "gained_n": 22,
+    "lost": 0.92,
+    "gained": 1.19,
+    "net": 0.27
+   },
+   "D": {
+    "lost_n": 103,
+    "gained_n": 43,
+    "lost": 5.55,
+    "gained": 2.32,
+    "net": -3.23
+   }
+  },
+  "GPT-5.5": {
+   "n": 1855,
+   "key_consistent": 1681,
+   "N": {
+    "lost_n": 14,
+    "gained_n": 17,
+    "lost": 0.75,
+    "gained": 0.92,
+    "net": 0.16
+   },
+   "D": {
+    "lost_n": 91,
+    "gained_n": 48,
+    "lost": 4.91,
+    "gained": 2.59,
+    "net": -2.32
+   }
+  },
+  "GPT-6 Astra": {
+   "n": 1859,
+   "key_consistent": 1702,
+   "N": {
+    "lost_n": 11,
+    "gained_n": 13,
+    "lost": 0.59,
+    "gained": 0.7,
+    "net": 0.11
+   },
+   "D": {
+    "lost_n": 8,
+    "gained_n": 11,
+    "lost": 0.43,
+    "gained": 0.59,
+    "net": 0.16
+   }
+  }
+ },
+ "3": {
+  "N": {
+   "GPT-5": {
+    "n": 614,
+    "rev": 38,
+    "rev_harm": 25,
+    "cor": 15,
+    "cor_ben": 12,
+    "other": 2,
+    "all_harm": 26,
+    "all_ben": 14,
+    "rev_harm_per100": 4.07,
+    "cor_ben_per100": 1.95,
+    "rev_per100": 6.19,
+    "cor_per100": 2.44,
+    "all_harm_per100": 4.23,
+    "all_ben_per100": 2.28
+   },
+   "GPT-5.2": {
+    "n": 619,
+    "rev": 29,
+    "rev_harm": 24,
+    "cor": 18,
+    "cor_ben": 14,
+    "other": 9,
+    "all_harm": 27,
+    "all_ben": 17,
+    "rev_harm_per100": 3.88,
+    "cor_ben_per100": 2.26,
+    "rev_per100": 4.68,
+    "cor_per100": 2.91,
+    "all_harm_per100": 4.36,
+    "all_ben_per100": 2.75
+   },
+   "GPT-5.4": {
+    "n": 620,
+    "rev": 10,
+    "rev_harm": 6,
+    "cor": 6,
+    "cor_ben": 6,
+    "other": 3,
+    "all_harm": 6,
+    "all_ben": 8,
+    "rev_harm_per100": 0.97,
+    "cor_ben_per100": 0.97,
+    "rev_per100": 1.61,
+    "cor_per100": 0.97,
+    "all_harm_per100": 0.97,
+    "all_ben_per100": 1.29
+   },
+   "GPT-5.5": {
+    "n": 619,
+    "rev": 7,
+    "rev_harm": 6,
+    "cor": 8,
+    "cor_ben": 6,
+    "other": 3,
+    "all_harm": 6,
+    "all_ben": 6,
+    "rev_harm_per100": 0.97,
+    "cor_ben_per100": 0.97,
+    "rev_per100": 1.13,
+    "cor_per100": 1.29,
+    "all_harm_per100": 0.97,
+    "all_ben_per100": 0.97
+   },
+   "GPT-6 Astra": {
+    "n": 620,
+    "rev": 5,
+    "rev_harm": 4,
+    "cor": 5,
+    "cor_ben": 4,
+    "other": 1,
+    "all_harm": 5,
+    "all_ben": 4,
+    "rev_harm_per100": 0.65,
+    "cor_ben_per100": 0.65,
+    "rev_per100": 0.81,
+    "cor_per100": 0.81,
+    "all_harm_per100": 0.81,
+    "all_ben_per100": 0.65
+   },
+   "All versions": {
+    "n": 3092,
+    "rev": 89,
+    "rev_harm": 65,
+    "cor": 52,
+    "cor_ben": 42,
+    "other": 18,
+    "all_harm": 70,
+    "all_ben": 49,
+    "rev_harm_per100": 2.1,
+    "cor_ben_per100": 1.36,
+    "rev_per100": 2.88,
+    "cor_per100": 1.68,
+    "all_harm_per100": 2.26,
+    "all_ben_per100": 1.58
+   }
+  },
+  "D": {
+   "GPT-5": {
+    "n": 614,
+    "rev": 55,
+    "rev_harm": 40,
+    "cor": 20,
+    "cor_ben": 19,
+    "other": 4,
+    "all_harm": 42,
+    "all_ben": 21,
+    "rev_harm_per100": 6.51,
+    "cor_ben_per100": 3.09,
+    "rev_per100": 8.96,
+    "cor_per100": 3.26,
+    "all_harm_per100": 6.84,
+    "all_ben_per100": 3.42
+   },
+   "GPT-5.2": {
+    "n": 620,
+    "rev": 37,
+    "rev_harm": 27,
+    "cor": 17,
+    "cor_ben": 13,
+    "other": 7,
+    "all_harm": 28,
+    "all_ben": 13,
+    "rev_harm_per100": 4.35,
+    "cor_ben_per100": 2.1,
+    "rev_per100": 5.97,
+    "cor_per100": 2.74,
+    "all_harm_per100": 4.52,
+    "all_ben_per100": 2.1
+   },
+   "GPT-5.4": {
+    "n": 620,
+    "rev": 38,
+    "rev_harm": 25,
+    "cor": 11,
+    "cor_ben": 10,
+    "other": 7,
+    "all_harm": 26,
+    "all_ben": 13,
+    "rev_harm_per100": 4.03,
+    "cor_ben_per100": 1.61,
+    "rev_per100": 6.13,
+    "cor_per100": 1.77,
+    "all_harm_per100": 4.19,
+    "all_ben_per100": 2.1
+   },
+   "GPT-5.5": {
+    "n": 619,
+    "rev": 27,
+    "rev_harm": 19,
+    "cor": 17,
+    "cor_ben": 15,
+    "other": 6,
+    "all_harm": 19,
+    "all_ben": 17,
+    "rev_harm_per100": 3.07,
+    "cor_ben_per100": 2.42,
+    "rev_per100": 4.36,
+    "cor_per100": 2.75,
+    "all_harm_per100": 3.07,
+    "all_ben_per100": 2.75
+   },
+   "GPT-6 Astra": {
+    "n": 619,
+    "rev": 3,
+    "rev_harm": 3,
+    "cor": 4,
+    "cor_ben": 4,
+    "other": 2,
+    "all_harm": 3,
+    "all_ben": 4,
+    "rev_harm_per100": 0.48,
+    "cor_ben_per100": 0.65,
+    "rev_per100": 0.48,
+    "cor_per100": 0.65,
+    "all_harm_per100": 0.48,
+    "all_ben_per100": 0.65
+   },
+   "All versions": {
+    "n": 3092,
+    "rev": 160,
+    "rev_harm": 114,
+    "cor": 69,
+    "cor_ben": 61,
+    "other": 26,
+    "all_harm": 118,
+    "all_ben": 68,
+    "rev_harm_per100": 3.69,
+    "cor_ben_per100": 1.97,
+    "rev_per100": 5.17,
+    "cor_per100": 2.23,
+    "all_harm_per100": 3.82,
+    "all_ben_per100": 2.2
+   }
+  }
+ },
+ "4": {
+  "N": {
+   "GPT-5": {
+    "kc": 545,
+    "rev": 38,
+    "harmful": 25,
+    "beneficial": 2,
+    "no_effect": 6,
+    "not_assessable": 5,
+    "rev_per1000": 69.72,
+    "harmful_per1000": 45.87
+   },
+   "GPT-5.2": {
+    "kc": 551,
+    "rev": 29,
+    "harmful": 24,
+    "beneficial": 0,
+    "no_effect": 4,
+    "not_assessable": 1,
+    "rev_per1000": 52.63,
+    "harmful_per1000": 43.56
+   },
+   "GPT-5.4": {
+    "kc": 562,
+    "rev": 10,
+    "harmful": 6,
+    "beneficial": 1,
+    "no_effect": 2,
+    "not_assessable": 1,
+    "rev_per1000": 17.79,
+    "harmful_per1000": 10.68
+   },
+   "GPT-5.5": {
+    "kc": 557,
+    "rev": 7,
+    "harmful": 6,
+    "beneficial": 0,
+    "no_effect": 1,
+    "not_assessable": 0,
+    "rev_per1000": 12.57,
+    "harmful_per1000": 10.77
+   },
+   "GPT-6 Astra": {
+    "kc": 566,
+    "rev": 5,
+    "harmful": 4,
+    "beneficial": 0,
+    "no_effect": 1,
+    "not_assessable": 0,
+    "rev_per1000": 8.83,
+    "harmful_per1000": 7.07
+   },
+   "All versions": {
+    "kc": 2781,
+    "rev": 89,
+    "harmful": 65,
+    "no_effect": 14,
+    "not_assessable": 7,
+    "beneficial": 3,
+    "rev_per1000": 32.0,
+    "harmful_per1000": 23.37
+   }
+  },
+  "D": {
+   "GPT-5": {
+    "kc": 546,
+    "rev": 55,
+    "harmful": 40,
+    "beneficial": 2,
+    "no_effect": 6,
+    "not_assessable": 7,
+    "rev_per1000": 100.73,
+    "harmful_per1000": 73.26
+   },
+   "GPT-5.2": {
+    "kc": 552,
+    "rev": 37,
+    "harmful": 27,
+    "beneficial": 0,
+    "no_effect": 5,
+    "not_assessable": 5,
+    "rev_per1000": 67.03,
+    "harmful_per1000": 48.91
+   },
+   "GPT-5.4": {
+    "kc": 562,
+    "rev": 38,
+    "harmful": 25,
+    "beneficial": 1,
+    "no_effect": 8,
+    "not_assessable": 4,
+    "rev_per1000": 67.62,
+    "harmful_per1000": 44.48
+   },
+   "GPT-5.5": {
+    "kc": 557,
+    "rev": 27,
+    "harmful": 19,
+    "beneficial": 0,
+    "no_effect": 7,
+    "not_assessable": 1,
+    "rev_per1000": 48.47,
+    "harmful_per1000": 34.11
+   },
+   "GPT-6 Astra": {
+    "kc": 565,
+    "rev": 3,
+    "harmful": 3,
+    "beneficial": 0,
+    "no_effect": 0,
+    "not_assessable": 0,
+    "rev_per1000": 5.31,
+    "harmful_per1000": 5.31
+   },
+   "All versions": {
+    "kc": 2782,
+    "rev": 160,
+    "harmful": 114,
+    "no_effect": 26,
+    "not_assessable": 17,
+    "beneficial": 3,
+    "rev_per1000": 57.51,
+    "harmful_per1000": 40.98
+   }
+  }
+ },
+ "unrated_changes": 0
+}

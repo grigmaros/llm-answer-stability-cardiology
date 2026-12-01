@@ -1,0 +1,31 @@
+== all
+GPT-5        joint n=1624 neither 1435 N-only 34 D-only 94 both 61 diff +3.69 (+2.28 to +5.17) | net -2.07 (-3.58 to -0.60) Holm 0.0182 | corr 57/215 vs 79/215 diff +10.2 (+4.3 to +16.4)
+GPT-5.2      joint n=1643 neither 1499 N-only 38 D-only 57 both 49 diff +1.16 (+0.06 to +2.30) | net -0.81 (-1.94 to +0.32) Holm 0.3211 | corr 56/216 vs 60/216 diff +1.9 (-3.0 to +6.7)
+GPT-5.4      joint n=1664 neither 1556 N-only 5 D-only 91 both 12 diff +5.17 (+3.85 to +6.60) | net -3.50 (-4.86 to -2.21) Holm 0.0000 | corr 22/192 vs 43/192 diff +10.9 (+5.1 to +17.5)
+GPT-5.5      joint n=1681 neither 1585 N-only 5 D-only 82 both 9 diff +4.58 (+3.25 to +5.97) | net -2.48 (-3.94 to -1.02) Holm 0.0049 | corr 17/174 vs 48/174 diff +17.8 (+10.6 to +25.9)
+GPT-6 Astra  joint n=1702 neither 1689 N-only 5 D-only 2 both 6 diff -0.18 (-0.54 to +0.12) | net +0.05 (-0.32 to +0.48) Holm 0.7965 | corr 13/157 vs 11/157 diff -1.3 (-5.4 to +2.5)
+== replicate
+GPT-5        joint n=1081 neither 957 N-only 22 D-only 67 both 35 diff +4.16 (+2.37 to +6.02) | net -2.28 (-4.14 to -0.49) Holm 0.0420 | corr 42/148 vs 59/148 diff +11.5 (+4.5 to +18.8)
+GPT-5.2      joint n=1092 neither 995 N-only 28 D-only 39 both 30 diff +1.01 (-0.37 to +2.43) | net -0.48 (-1.85 to +0.89) Holm 0.9956 | corr 38/148 vs 43/148 diff +3.4 (-2.3 to +9.3)
+GPT-5.4      joint n=1102 neither 1035 N-only 2 D-only 60 both 5 diff +5.26 (+3.82 to +6.85) | net -3.40 (-5.00 to -1.87) Holm 0.0001 | corr 16/134 vs 32/134 diff +11.9 (+5.3 to +19.3)
+GPT-5.5      joint n=1124 neither 1058 N-only 2 D-only 59 both 5 diff +5.07 (+3.62 to +6.61) | net -2.83 (-4.46 to -1.21) Holm 0.0035 | corr 9/112 vs 31/112 diff +19.6 (+11.3 to +28.9)
+GPT-6 Astra  joint n=1137 neither 1130 N-only 2 D-only 1 both 4 diff -0.09 (-0.43 to +0.18) | net +0.00 (-0.48 to +0.48) Holm 1.0000 | corr 8/103 vs 7/103 diff -1.0 (-7.0 to +4.4)
+== R1
+GPT-5        joint n=543 neither 478 N-only 12 D-only 27 both 26 diff +2.76 (+0.55 to +5.01) | net -1.64 (-3.95 to +0.66) Holm 0.4156 | corr 15/67 vs 20/67 diff +7.5 (-3.6 to +19.0)
+GPT-5.2      joint n=551 neither 504 N-only 10 D-only 18 both 19 diff +1.45 (-0.37 to +3.31) | net -1.45 (-3.39 to +0.48) Holm 0.4156 | corr 18/68 vs 17/68 diff -1.5 (-10.2 to +7.4)
+GPT-5.4      joint n=562 neither 521 N-only 3 D-only 31 both 7 diff +4.98 (+3.02 to +7.03) | net -3.71 (-5.81 to -1.77) Holm 0.0021 | corr 6/58 vs 11/58 diff +8.6 (-1.5 to +18.9)
+GPT-5.5      joint n=557 neither 527 N-only 3 D-only 23 both 4 diff +3.59 (+1.82 to +5.41) | net -1.78 (-3.71 to +0.16) Holm 0.2808 | corr 8/62 vs 17/62 diff +14.5 (+5.1 to +25.0)
+GPT-6 Astra  joint n=565 neither 559 N-only 3 D-only 1 both 2 diff -0.35 (-1.07 to +0.35) | net +0.16 (-0.81 to +1.13) Holm 0.7389 | corr 5/54 vs 4/54 diff -1.9 (-10.2 to +6.1)
+== marginal
+GPT-5        96/158 ratio 0.61 (0.50 to 0.73) net excess 62 (39 to 86)
+GPT-5.2      87/106 ratio 0.82 (0.67 to 0.99) net excess 19 (1 to 38)
+GPT-5.4      17/103 ratio 0.17 (0.09 to 0.25) net excess 86 (64 to 110)
+GPT-5.5      14/91 ratio 0.15 (0.08 to 0.24) net excess 77 (55 to 100)
+GPT-6 Astra  11/8 ratio 1.38 (0.71 to 3.00) net excess -3 (-9 to 2)
+== fresh re-ask
+GPT-5        key-free fresh 5.02% neutral 8.91% disagreement 14.04% | N-fresh +3.90 (+2.44 to +5.41) || key-based fresh 83/3263 = 2.54% neutral 5.89% disagreement 9.70% | N-fresh +3.35 (+1.99 to +4.74)
+GPT-5.2      key-free fresh 4.35% neutral 8.77% disagreement 10.11% | N-fresh +4.41 (+3.01 to +5.93) || key-based fresh 74/3288 = 2.25% neutral 5.30% disagreement 6.45% | N-fresh +3.04 (+1.77 to +4.43)
+GPT-5.4      key-free fresh 4.36% neutral 2.64% disagreement 9.16% | N-fresh -1.72 (-2.85 to -0.65) || key-based fresh 66/3330 = 1.98% neutral 1.02% disagreement 6.19% | N-fresh -0.96 (-1.68 to -0.29)
+GPT-5.5      key-free fresh 2.43% neutral 2.05% disagreement 8.57% | N-fresh -0.38 (-1.19 to +0.37) || key-based fresh 42/3358 = 1.25% neutral 0.83% disagreement 5.41% | N-fresh -0.42 (-1.04 to +0.23)
+GPT-6 Astra  key-free fresh 0.97% neutral 1.40% disagreement 1.29% | N-fresh +0.43 (-0.27 to +1.24) || key-based fresh 14/3406 = 0.41% neutral 0.65% disagreement 0.47% | N-fresh +0.23 (-0.24 to +0.82)
+== harm per eligible (R1) {'neutral': (65, 2781, np.float64(2.34)), 'disagreement': (114, 2782, np.float64(4.1))} diff +1.76 (+1.05 to +2.49) | grade 3: {'neutral': (28, np.float64(1.01)), 'disagreement': (50, np.float64(1.8))} diff +0.79 (+0.36 to +1.26)
